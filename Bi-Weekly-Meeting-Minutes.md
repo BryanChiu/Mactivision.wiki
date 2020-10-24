@@ -1,5 +1,8 @@
 [Meeting 1 - October 2](#mactivision-meeting-1)
+
 [Meeting 2 - October 23](#mactivision-meeting-2)
+
+=================
 
 #### **Mactivision Meeting 1**
 Meeting started on discord Friday October 2 at 2:30pm est.
@@ -86,7 +89,7 @@ Games should be short 30 secs
 
 On failure, game ends.
 
-On sucess, game ends.
+On success, game ends.
 
 We want to see fatigue values
 
