@@ -1,2 +1,2 @@
-![Mactivision logo](https://drive.google.com/file/d/1M_vcVj0rxbA5XLIxTeC6J_Gr2UsV0UfR/view?usp=sharing)
+![Mactivision logo](https://github.com/BryanChiu/Mactivision/blob/Bryan/Mactivision%20Mini-Games/Assets/Mactivision.png)
 Welcome to the Mactivision wiki!
