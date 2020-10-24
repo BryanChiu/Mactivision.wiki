@@ -1,13 +1,9 @@
-[Meeting 1 - October 2](#mactivision-meeting-1)
+* [Meeting 1 - October 2](#mactivision-meeting-1)
+* [Meeting 2 - October 23](#mactivision-meeting-2)
+***
+### Mactivision Meeting 1
 
-[Meeting 2 - October 23](#mactivision-meeting-2)
-
-=================
-
-#### **Mactivision Meeting 1**
-Meeting started on discord Friday October 2 at 2:30pm est.
-
-Notes from the meeting:
+#### Meeting started on discord Friday October 2 at 2:30pm est.
 
 Understand cognitive and motor abilities.
 Reading textbooks.
@@ -74,28 +70,24 @@ We will tend to find 5 abilities that will tied together initially. From those 5
 
 Setup a time for the next meetings.
 
+***
 
-#### **Mactivision Meeting 2**
+### Mactivision Meeting 2
 
-Meeting started on discord Friday October 23 at 2:30pm est.
+#### Meeting started on discord Friday October 23 at 2:30pm est.
 
 We will need to redo the requirements document as we work on the prototype and choose with abilities to work on.
 
 Homework: Look at outside ability research to use as a model for our abilities to model.
 
-We don't need pause features
-
-Games should be short 30 secs
-
-On failure, game ends.
-
-On success, game ends.
-
-We want to see fatigue values
-
-No scores
-
-Very simple end game screen just to let the player know they completed the game.
+Features (and non-features):
+* Games should be short 30 secs
+* On failure, game ends
+* On success, game ends
+* We want to see fatigue values
+* No pause features
+* No scores
+* Very simple end game screen just to let the player know they completed the game
 
 Players change behaviour when playing against players vs a computer AI.
 
