@@ -1,4 +1,4 @@
-# TODO
+# Instructions
 
 You will refine your SRS into something that better describes the software that you will (or ought to) implement. Of course, you should incorporate the lessons learned through implementing your prototype in here.  The deliverable will consist of the following information:
 
