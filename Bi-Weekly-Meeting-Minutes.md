@@ -1,5 +1,6 @@
 * [Meeting 1 - October 2](#mactivision-meeting-1)
 * [Meeting 2 - October 23](#mactivision-meeting-2)
+* [Meeting 2 - November 05](#mactivision-meeting-3)
 ***
 ### Mactivision Meeting 1
 
@@ -102,3 +103,9 @@ Have a que for mini games to have the player run through a games.
 Testing pulling a pushing to git repo
 
 Create System Context Filter
+
+***
+
+### Mactivision Meeting 3
+
+stuff
