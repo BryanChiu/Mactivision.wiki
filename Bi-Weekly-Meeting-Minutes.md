@@ -1,6 +1,6 @@
 * [Meeting 1 - October 2](#mactivision-meeting-1)
 * [Meeting 2 - October 23](#mactivision-meeting-2)
-* [Meeting 2 - November 05](#mactivision-meeting-3)
+* [Meeting 3 - November 05](#mactivision-meeting-3)
 ***
 ### Mactivision Meeting 1
 
