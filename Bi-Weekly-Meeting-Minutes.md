@@ -108,4 +108,54 @@ Create System Context Filter
 
 ### Mactivision Meeting 3
 
-stuff
+What have we done so far:
+    Finished Demo
+
+What we are doing next:
+    Finish design document.
+
+Can we make changes to the game on the fly?
+
+Can the framework make changes the game?
+
+The framework could change the objective of the game?
+
+Can the framework create a chain of objective in order to 
+increase difficulty over time.
+
+If we want to change the game.
+
+Add varibles into the framework that allows the researchers to modify
+the mini games.
+
+Come up with 3 mini games for design documents.
+
+Key decisions will be made about the backend rather than the mini games.
+
+Connect requirements document to implementation.
+
+Token Change Detection
+Type Change Detection
+
+Token = green apple vs red apple
+Type = apple vs orange
+
+Visual Perception = a grouping of different visual abilities
+
+Never going to seperate from a game, so keep graphics and audio things that are normal for a game.
+
+If we a progress meter it has to be very subtle.
+
+Keep consistency between mini games.
+
+Use the same avatar.
+
+Design document. Define how we will we presenting data (scatter plots for button presses etc.)
+
+Game 1:
+* We want make the length of the dig variable.
+* Good enough polish in prototype.
+
+Game 2:
+* Steering
+* Semantic Memory - Mapping of steering (what if up is down instead of up is down)
