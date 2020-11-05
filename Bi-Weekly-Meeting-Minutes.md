@@ -114,27 +114,19 @@ What have we done so far:
 What we are doing next:
     Finish design document.
 
-Can we make changes to the game on the fly?
+The framework could change the objective of the game for each new instance of the game.
 
-Can the framework make changes the game?
+Can the framework create a chain of objective in order to increase difficulty over time.
 
-The framework could change the objective of the game?
-
-Can the framework create a chain of objective in order to 
-increase difficulty over time.
-
-If we want to change the game.
-
-Add varibles into the framework that allows the researchers to modify
-the mini games.
+Add variables into the framework that allows the researchers to modify the mini games.
 
 Come up with 3 mini games for design documents.
 
-Key decisions will be made about the backend rather than the mini games.
+Most important decisions will be made about the back end rather than the mini games.
 
 Connect requirements document to implementation.
 
-Token Change Detection
+Token Change Detection (not direction)
 Type Change Detection
 
 Token = green apple vs red apple
@@ -142,13 +134,11 @@ Type = apple vs orange
 
 Visual Perception = a grouping of different visual abilities
 
-Never going to seperate from a game, so keep graphics and audio things that are normal for a game.
+Never going to separate from a game, so keep graphics and audio things that are normal for a game.
 
-If we a progress meter it has to be very subtle.
+If we have a progress meter it has to be very subtle.
 
-Keep consistency between mini games.
-
-Use the same avatar.
+Keep consistency between mini games. Use the same avatar.
 
 Design document. Define how we will we presenting data (scatter plots for button presses etc.)
 
