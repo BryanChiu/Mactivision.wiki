@@ -20,8 +20,8 @@ Your modules should be derived from the information in 1-3 above. Each module wi
 
 ## A list of changes that you made to your SRS, because you learned of mistakes, or simply needed improvements, because of doing the above.
 
-A diagram of the "depends on" relation between your modules. A module A usually depends on module B when A does an explicit call to a method of 
-B. Circular dependencies are usually a sign of a bad decomposition (but not always). For the modules that contain significant algorithms, or maintain non-trivial invariants, these should be documented too.
+## A diagram of the "depends on" relation between your modules.
+A module A usually depends on module B when A does an explicit call to a method of B. Circular dependencies are usually a sign of a bad decomposition (but not always). For the modules that contain significant algorithms, or maintain non-trivial invariants, these should be documented too.
 
 Marks will be allocated for completeness, meaning that your design document adequately covers everything that was discussed in your SRS. This will also be tied to traceability: your explicitly linking of design points to particular parts of the SRS. In other words, it is up to you to provide explicit evidence of completeness, not up to us to do the work to verify it; we will be auditing your document, not verifying it.
 
