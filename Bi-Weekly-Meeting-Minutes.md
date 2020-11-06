@@ -108,6 +108,8 @@ Create System Context Filter
 
 ### Mactivision Meeting 3
 
+#### Meeting started on discord Thursday November 5 at 1:00pm est.
+
 What have we done so far:
     Finished Demo
 
