@@ -1,4 +1,4 @@
-* [Meeting 1 - October 2](#mactivision-meeting-1)
+* [Meeting 1 - October 02](#mactivision-meeting-1)
 * [Meeting 2 - October 23](#mactivision-meeting-2)
 * [Meeting 3 - November 05](#mactivision-meeting-3)
 ***
