@@ -106,48 +106,52 @@ Create System Context Filter
 
 ***
 
-### Mactivision Meeting 3
+# Mactivision Meeting 3
 
-#### Meeting started on discord Thursday November 5 at 1:00pm est.
+* Meeting started on discord Thursday November 5 at 1:00pm est.
+* Everyone attended.
 
-What have we done so far:
-    Finished Demo
+## Before the meeting:
 
-What we are doing next:
-    Finish design document.
+* Ask how many mini games should be described in the design document.
+* Come up with a design for game 2.
+* Make sure we are on the right track for game 1 and game 2 as to what abilities they are capturing.
+* Ask for clarification on some of the terminology found in textbooks and online with regards to abilities. 
 
-The framework could change the objective of the game for each new instance of the game.
+## General Discussion
 
-Can the framework create a chain of objective in order to increase difficulty over time.
+* Explained to Sasha what we had done so far since last meeting. 
+* She had not seen our prototype so we demo'd it for her. She liked what we had so far. Polish was at a good level.
+* Sasha wanted to know what we were working on next so we could ask questions related to the next deliverable.
+* We said that we will be finishing the design document and we like to ask questions related to that.
+* We asked Sasha how many mini games we should design for the design document. She said that three would be a good number.
+* We had already designed one for the prototype, informally, and brainstormed about game 2 before the meeting.
+* Terminology: Token Change Detection (not direction) Type Change Detection, Token = green apple vs red apple Type = apple vs orange
+* Terminology: Visual Perception = a grouping of different visual abilities
 
-Add variables into the framework that allows the researchers to modify the mini games.
+## Design Discussions for the Project
 
-Come up with 3 mini games for design documents.
+* Allow administrators of the battery to make slight changes to the objective of the game by passing variables to the mini games.
+This would allow the mini games to very slightly when they have to be repeated in order to get a better measurement. 
+* Could these same variables be used to increase or decrease the difficulty of the challenges over time?
+* Most important decisions will be made about the back end rather than the mini games.
+* Connect requirements document to implementation.
+* Never tests should a remain a game, so keep graphics and audio things that are normal for a game.
+* If we have a progress meter it has to be very subtle.
+* Keep consistency between mini games. Use the same avatar.
+* Define how we will we presenting data (scatter plots for button presses etc.)
 
-Most important decisions will be made about the back end rather than the mini games.
+### Game 1 Discussions:
 
-Connect requirements document to implementation.
-
-Token Change Detection (not direction)
-Type Change Detection
-
-Token = green apple vs red apple
-Type = apple vs orange
-
-Visual Perception = a grouping of different visual abilities
-
-Never going to separate from a game, so keep graphics and audio things that are normal for a game.
-
-If we have a progress meter it has to be very subtle.
-
-Keep consistency between mini games. Use the same avatar.
-
-Design document. Define how we will we presenting data (scatter plots for button presses etc.)
-
-Game 1:
 * We want make the length of the dig variable.
-* Good enough polish in prototype.
 
-Game 2:
+### Game 2 Discussions:
+
 * Steering
 * Semantic Memory - Mapping of steering (what if up is down instead of up is down)
+
+## For Next Meeting
+
+* More clarification on steering ability with regards to game design 2 and abilities in general.
+* Explain game design 3 and get feedback.
+* Any other questions that come during the creation of the design document.
