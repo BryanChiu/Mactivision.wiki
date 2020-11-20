@@ -159,7 +159,7 @@ This would allow the mini games to very slightly when they have to be repeated i
 
 ***
 
-# Mactivision Meeting 3
+# Mactivision Meeting 4
 
 Meeting took place on 2020-11-20 between 2:30 and 2:50 pm.
 
