@@ -155,3 +155,33 @@ This would allow the mini games to very slightly when they have to be repeated i
 * More clarification on steering ability with regards to game design 2 and abilities in general.
 * Explain game design 3 and get feedback.
 * Any other questions that come during the creation of the design document.
+
+***
+
+# Meeting Minutes 4
+
+Meeting took place on 2020-11-20 between 2:30 and 2:50 pm.
+
+## Meeting Agenda
+* Short meeting just to touch base and update Sasha on our progress.
+* Explain the design of the new game designs (Feeder and Rockstar) included in the design document. Get the green light on new designs.
+* Discuss next deliverable.
+* Discuss changing meeting times.
+
+## New Game Designs
+* Talked about the Feeder game, which is intended to measure updating work memory. Supervisor thought it was a good idea but wanted to make sure we captured all the other abilities that may exist besides updating working memory.
+* Talked about the Rockstar game, which is intended to measure divided attention. Supervisor approved, but also reminded us that multitasking was also an ability that is very much associated with divided attention.
+ 
+## Prototype Discussion
+* Talked about Prototype 2 due date.
+* Talked about what we will deliver for Prototype 2. Explained that we would deliver three game prototypes similar to Prototype 1 and also implement that Battery which switches between games, the configuration file for the battery and the Data Manager which presents the data after the battery is complete.
+
+## Discuss Meeting Times
+* We discussed moving the meeting day up a week or back a week.
+* It was decided that we would keep the meeting on the current schedule but make changes on a case by case basis depending on the timing of the deliverables.
+* Discussed that the second meeting in December would probably need to be moved because of exams.
+
+# For Next Meeting
+* Set new meeting time depending on availability of team members during exams.
+* If design document is marked go over what went well and what didn't. What changes need to be made, if any?
+
