@@ -1,6 +1,7 @@
 * [Meeting 1 - October 02](#mactivision-meeting-1)
 * [Meeting 2 - October 23](#mactivision-meeting-2)
 * [Meeting 3 - November 05](#mactivision-meeting-3)
+* [Meeting 4 - November 20](#mactivision-meeting-4)
 ***
 ### Mactivision Meeting 1
 
@@ -181,7 +182,8 @@ Meeting took place on 2020-11-20 between 2:30 and 2:50 pm.
 * It was decided that we would keep the meeting on the current schedule but make changes on a case by case basis depending on the timing of the deliverables.
 * Discussed that the second meeting in December would probably need to be moved because of exams.
 
-# For Next Meeting
+## For Next Meeting
 * Set new meeting time depending on availability of team members during exams.
 * If design document is marked go over what went well and what didn't. What changes need to be made, if any?
 
+***
