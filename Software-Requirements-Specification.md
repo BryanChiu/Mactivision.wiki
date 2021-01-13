@@ -315,207 +315,328 @@ The stakeholders for this project are:
 
 ## 3. Requirements
 
-__Product Use Case (PUC) Table (Generic Measurement Module)__
+__Product Use Case (PUC) Table (Measurement Module)__
 PUC | PUC Name           | Actor(s)         | Input / Output
 ----|--------------------|------------------|---------------
-1   | Metric Event       | System           | DateTime Input(IN)
-2   | Event Time         | System           | Time(OUT)
-3   | Button Event       | Player, System   | Key Input(IN) 
-4   | Position Event     | Player, System   | Vector3(IN) 
-5   | Memory Event       | Player, System   | Choice(IN)
+M-1 | Start Recording    | System           | Success(OUT)
+M-2 | Stop Recording     | System           | Success(OUT)
+M-3 | Record Event       | System           | Event(IN) Success(OUT)
+M-4 | Button Event       | Player, System   | Time DateTime(IN) KeyCode(IN) KeyState Bool(IN)
+M-5 | Position Event     | Player, System   | Vector3(IN) 
+M-6 | Memory Event       | Player, System   | Time DateTime(IN) Answers List (IN) Current String(IN) Choice Bool(IN)
+M-7 | Log Metrics        | System           | JSON File(OUT)
 
-__Product Use Case (PUC) Table (Generic Game)__
-PUC | PUC Name           | Actor(s)         | Input / Output
-----|--------------------|------------------|---------------
-6  | Move Player        | Player           | Key Input(IN), Pos Vector3(OUT)
-7  | Start Screen       | Player           | Key Input(IN)
-8  | End Screen         | Player           | Key Input(IN)
-9  | Move Camera        | Player, System   | Key Input(IN), Pos Vector3(OUT)
-10 | Move Entity        | System           | Key Input(IN), Pos Vector3(OUT)
-11 | Animate Sprite     | Player, System   | Sprites EntityList(IN), Animation Entity(OUT)
-12 | Switch Animation   | Player, System   | Event(IN), Animation Entity(OUT)
-13 | Get Event          | System           | Unity Event(OUT)
-14 | Create Entity      | System           | Game Entity(IN)
-15 | Destroy Entity     | System           | Game Entity(IN)
-16 | Set Physics        | System           | Game Entity(IN)
-17 | Modify Game State  | System           | State Object(IN), State Object(OUT)
+__Product Use Case (PUC) Table (Game Scene)__
+PUC  | PUC Name           | Actor(s)         | Input / Output
+-----|--------------------|------------------|---------------
+G-1  | Move Player        | Player           | Key Input(IN), Pos Vector3(OUT)
+G-2  | Move Camera        | Player, System   | Key Input(IN), Pos Vector3(OUT)
+G-3  | Move Entity        | System           | Key Input(IN), Pos Vector3(OUT)
+G-4  | Animate Sprite     | Player, System   | Sprites EntityList(IN), Animation Entity(OUT)
+G-5  | Switch Animation   | Player, System   | Event(IN), Animation Entity(OUT)
+G-6  | Get Event          | System           | Unity Event(OUT)
+G-7  | Create Entity      | System           | Game Entity(IN)
+G-8  | Destroy Entity     | System           | Game Entity(IN)
+G-9  | Set Physics        | System           | Game Entity(IN)
+G-10 | Set Level State    | System           | State Object(IN), State Object(OUT)
+G-11 | Setup              | System           | LevelState Int(OUT)
+G-12 | Start Level        | System           | LevelState Int(OUT)
+G-13 | End Level          | System           | Delay Float(IN) Success Bool(OUT)
+G-14 | Countdown          | System           | LevelState Int(OUT)
+G-15 | Show GUI           | System           | Success Bool(OUT)
+G-16 | Hide GUI           | System           | Success Bool(OUT)
+G-17 | On GUI             | System           | Event Event(IN) LevelState(OUT)
+G-18 | Update             | System           | GameConfig(OUT)
 
 __Product Use Case (PUC) Table (Battery Module)__
-PUC | PUC Name           | Actor(s)         | Input / Output
-----|--------------------|------------------|---------------
-18  | Start Battery      | System           | Configuration Data JSON(IN)
-19  | Start Mini-game    | System           | Game Order Int(IN)
-20  | End Mini-game      | System           | Game Data JSON(OUT)
-21  | End Battery        | System           | Battery Data JSON(OUT)
+PUC  | PUC Name          | Actor(s)         | Input / Output
+-----|-------------------|------------------|---------------
+B-1  | Start Battery     | System           | Success Bool(OUT)
+B-2  | Output Path       | System           | Path String(OUT)
+B-3  | Current Config    | System           | Config GameConfig(OUT)
+B-4  | Load Battery      | System           | Config String(IN) BatteryConfig(OUT)
+B-5  | Load Scene        | System           | Scene String(IN) Success Bool(OUT)
+B-6  | End Battery       | System           | Success Bool(OUT)
+B-7  | Set Player Name   | System           | Name String(IN)
+B-8  | Load Next Scene   | System           | Success Bool(OUT)
+B-9  | Get Current Scene | System           | Scene String(OUT)
+B-10 | Game Name List    | System           | Names List<String>(OUT)
+B-11 | Write Config      | System           | JSON File(OUT) 
 
-__Product Use Case (PUC) Table (Data Manager)__
+__Product Use Case (PUC) Table (Data Presentation)__
 PUC | PUC Name           | Actor(s)         | Input / Output
 ----|--------------------|------------------|---------------
-22  | Read Data          | System           | In String(IN), Success Bool(OUT)
-23  | Present Data       | System           | Query String(IN) 
+D-1 | Read Data          | System           | In String(IN), Success Bool(OUT)
+D-2 | Present Data       | System           | Image(OUT) 
 
 __Individual Product Use Cases__
 
-PUC No. 1     | Event: Metric Event
+PUC M-1       | Event: Start Recording
 --------------|--------------------------------
 Trigger       | Start of measurement recording.
 Preconditions | A mini-game has started.
-Procedure     | Records start date and time for the current mini-game.
+Procedure     | Records date and time for the current mini-game.
 Outcome       | Store start date and time. 
 
-PUC No. 2     | Event: Event Time
+PUC M-2       | Event: Stop Recording
 --------------|--------------------------------
-Trigger       | Mini-game calls event time.
-Preconditions | A mini-game is running.
-Procedure     | Records the current time.
-Outcome       | New time is added to a list of times.
+Trigger       | Stop of measurement recording.
+Preconditions | A mini-game has started.
+Procedure     | Records date and time for the current mini-game.
+Outcome       | Store end date and time. 
 
-PUC No. 3     | Event: Button Event
+PUC M-3       | Event: Record Event
+--------------|--------------------------------
+Trigger       | Mini games asks to record event.
+Preconditions | A mini-game has started.
+Procedure     | Record event by event type.
+Outcome       | Stores events in a list.
+
+PUC M-4       | Event: Button Event
 --------------|--------------------------------
 Trigger       | Mini-game calls button event.
-Preconditions | A mini-game is running.
+Preconditions | A mini-game is running and in start state.
 Procedure     | Records the state of a button. Up or down.
 Outcome       | Button state is added to a list of buttons states.
 
-PUC No. 4     | Event: Position Event
+PUC M-5       | Event: Position Event
 --------------|--------------------------------
 Trigger       | Mini-game calls position event.
 Preconditions | A mini-game is running.
 Procedure     | Records the current position of entity.
 Outcome       | Position added to a list of positions for that entity.
 
-PUC No. 5     | Event: Memory Event
+PUC M-6       | Event: Memory Event
 --------------|--------------------------------
 Trigger       | Mini-game calls memory event.
 Preconditions | A mini-game is running.
 Procedure     | Records expected outcome and actual outcome from a mini-game objective.
 Outcome       | Expected outcome and actual outcomes is added to a list of outcomes.
 
-PUC No. 6     | Event: Move Player
+PUC M-7       | Event: Log Metrics
+--------------|--------------------------------
+Trigger       | Mini-game calls memory event.
+Preconditions | A mini-game is running but is in end state.
+Procedure     | Output recorded events into a JSON file.
+Outcome       | New JSON file containing recorded events is created in current Battery output directory for specific game/configuration being run.
+
+PUC G-1       | Event: Move Player
 --------------|--------------------------------
 Trigger       | Player input or mini-game call.
 Preconditions | A mini-game is running.
 Procedure     | Update player position in game world.
 Outcome       | Player moves to new coordinates.
 
-PUC No. 7     | Event: Start Screen
---------------|--------------------------------
-Trigger       | A mini-game is started.
-Preconditions | Battery is running.
-Procedure     | Player reads instructions and when ready starts the mini-game.
-Outcome       | Mini-game is started and measurements begin recording.
-
-PUC No. 8     | Event: End Screen
---------------|--------------------------------
-Trigger       | A mini-game is finished.
-Preconditions | Battery is running.
-Procedure     | Player is told the mini game has ended. Tell battery to go to next mini-game.
-Outcome       | Current mini-game is stopped and measurements stop recording. Next mini-game.
-
-PUC No. 9     | Event: Move Camera
+PUC G-2       | Event: Move Camera
 --------------|--------------------------------
 Trigger       | Player moves camera or camera follows player.
 Preconditions | A mini-game is running.
 Procedure     | Get player input. Set new camera coordinates.
 Outcome       | Camera is moved.
 
-PUC No. 10    | Event: Move Entity
+PUC G-3       | Event: Move Entity
 --------------|--------------------------------
 Trigger       | A mini-game requires entity to move or player interacts with entity.
 Preconditions | A mini-game is running.
 Procedure     | Set new entity coordinates.
 Outcome       | Entity is moved.
 
-PUC No. 11    | Event: Animate Sprite
+PUC G-4       | Event: Animate Sprite
 --------------|--------------------------------
 Trigger       | A mini-game calls animate sprite.
 Preconditions | A mini-game is running.
 Procedure     | Display sprites in a sequence in order to evoke the appearance that the entity is animated.
 Outcome       | Sprite animation appears on screen.
 
-PUC No. 12    | Event: Switch Animation
+PUC G-5       | Event: Switch Animation
 --------------|--------------------------------
 Trigger       | A mini-game calls switch animation.
 Preconditions | A mini-game is running.
 Procedure     | A sequence of sprites is switched to another sequence of sprites.
 Outcome       | Sprite animation changes from one to another.
 
-PUC No. 13    | Event: Get Event
+PUC G-6       | Event: Get Event
 --------------|--------------------------------
 Trigger       | A mini-game listens for events.
 Preconditions | A mini-game is running.
 Procedure     | A mini-game asks unity for if any new events have been made. Most common event will be player input. 
 Outcome       | A new event occurs.
 
-PUC No. 14    | Event: Create Entity
+PUC G-7       | Event: Create Entity
 --------------|--------------------------------
 Trigger       | A mini-game calls create entity.
 Preconditions | A mini-game is running.
 Procedure     | A mini-game creates a new entity and adds it to the game world.
 Outcome       | A new entity is created. Update game world.
 
-PUC No. 15    | Event: Destroy Entity
+PUC G-8       | Event: Destroy Entity
 --------------|--------------------------------
 Trigger       | A mini-game calls destroy entity.
 Preconditions | A mini-game is running.
 Procedure     | A mini-game destroys an entity and removes it from the game world.
 Outcome       | An entity is destroyed. Update game world.
 
-PUC No. 16    | Event: Set Physics
+PUC G-9       | Event: Set Physics
 --------------|--------------------------------
 Trigger       | A mini-game calls set physics.
 Preconditions | A mini-game is running.
 Procedure     | A mini-game applies physics to a game entity. Most common will be Unity's Collider2D.
 Outcome       | An entity now has physics.
 
-PUC No. 17    | Event: Modify Game State
+PUC G-10      | Event: Set Level State
 --------------|--------------------------------
 Trigger       | A mini-game updates game state variables.
 Preconditions | A mini-game is running.
 Procedure     | As the player interacts with the game world the game state must be updated to make sure the rendering of the game world reflects that interaction.
 Outcome       | A game state is changed. Update game world.
 
-PUC No. 18    | Event: Start Battery
+PUC G-11      | Event: Setup
+--------------|--------------------------------
+Trigger       | A mini-game is started.
+Preconditions | Battery is running.
+Procedure     | Set all game variables from game configuration.
+Outcome       | Game variables are set and game is now ready to run.
+
+PUC G-12      | Event: Start Level
+--------------|--------------------------------
+Trigger       | A mini-game is started.
+Preconditions | Battery is running.
+Procedure     | Player reads instructions and when ready starts the mini-game.
+Outcome       | Mini-game is started and measurements begin recording.
+
+PUC G-13      | Event: End Level
+--------------|--------------------------------
+Trigger       | A mini-game is finished.
+Preconditions | Battery is running.
+Procedure     | Player is told the mini game has ended. Tell battery to go to next mini-game.
+Outcome       | Current mini-game is stopped and measurements stop recording. Next mini-game.
+
+PUC G-14      | Event: Countdown
+--------------|--------------------------------
+Trigger       | A mini-game started or finished.
+Preconditions | Mini game is running.
+Procedure     | Countdown is played to prepare the player to start the game or go on to the next game.
+Outcome       | Countdown timer is displayed on screen. When countdown finishes the game starts or the game exits.
+
+PUC G-15      | Event: Show GUI
+--------------|--------------------------------
+Trigger       | A mini-game started or finished.
+Preconditions | Mini game is running.
+Procedure     | Show the start level and end level GUI.
+Outcome       | Player interacts with GUI to start or end the game.
+
+PUC G-16      | Event: Hide GUI
+--------------|--------------------------------
+Trigger       | A mini-game has started.
+Preconditions | Mini game is running.
+Procedure     | Hide the start level GUI.
+Outcome       | Player has started the game, hide the start game GUI.
+
+PUC G-17      | Event: On GUI
+--------------|--------------------------------
+Trigger       | A mini-game has started.
+Preconditions | Mini game is running.
+Procedure     | Handle the player events made on the GUI.
+Outcome       | Start and end level GUI is responds to player events.
+
+PUC G-18      | Event: Update
+--------------|--------------------------------
+Trigger       | A mini-game has started.
+Preconditions | Mini game is running.
+Procedure     | Update game state.
+Outcome       | Each frame update is called to manage game state.
+
+PUC B-1       | Event: Start Battery
 --------------|--------------------------------
 Trigger       | Start Unity Application
 Preconditions | Battery can load configuration data.
 Procedure     | Load configuration file. Apply configuration to battery. Get player identification. Wait for player to start.
 Outcome       | Battery Starts. Player is asked for identification and to start battery.
 
-PUC No. 19    | Event: Start Mini-game
+PUC B-2       | Event: Output Path
+--------------|--------------------------------
+Trigger       | Battery is started.
+Preconditions | Engine is running.
+Procedure     | Used to get the output path where metric data and configuration data will be stored.
+Outcome       | Metric and configuration data files will be stored in this path.
+
+PUC B-3       | Event: Current Config
+--------------|--------------------------------
+Trigger       | Battery is started.
+Preconditions | Engine is running.
+Procedure     | Get the current configuration data for the current mini game.
+Outcome       | When mini game is create it will request it's configuration data. Current config is called to get the data.
+
+PUC B-4       | Event: Load Battery
+--------------|--------------------------------
+Trigger       | Battery is started.
+Preconditions | Battery is running. No mini-games are running.
+Procedure     | Load a battery configuration from JSON file. 
+Outcome       | A battery configuration will be loaded which contains battery configuration data (which mini games to run) and mini game configuration data.
+
+PUC B-5       | Event: Load Scene
 --------------|--------------------------------
 Trigger       | Battery is started.
 Preconditions | Battery is running. No mini-games are running.
 Procedure     | A list of mini-games is created from the configuration file. Given a game on the list, the battery will load that game.  
 Outcome       | A mini-game is loaded and started.
 
-PUC No. 20    | Event: End Mini-game
---------------|--------------------------------
-Trigger       | A mini-game is completed.
-Preconditions | Battery is running
-Procedure     | Unload completed mini-game.
-Outcome       | A mini-game is unloaded.
-
-PUC No. 21    | Event: End Battery
+PUC B-6       | Event: End Battery
 --------------|--------------------------------
 Trigger       | Battery runs out of mini-games.
 Preconditions | Battery is running.
 Procedure     | Output JSON file with player name, configuration file and results of the battery. Player is prompted to close application.
 Outcome       | JSON file is created. Application is closed.
 
-PUC No. 22    | Event: Read Data
+PUC B-7       | Event: Set Player Name
+--------------|--------------------------------
+Trigger       | Battery runs out of mini-games.
+Preconditions | Battery is running.
+Procedure     | Request players name. Battery can't start mini games until valid player name is input.
+Outcome       | Battery starts and asks player for their name. Once the player has input their name the first game in the sequence of mini games will start, when the player is ready.
+
+PUC B-8       | Event: Load Next Scene
+--------------|--------------------------------
+Trigger       | Battery is start or mini-game requests next scene.
+Preconditions | Battery is running.
+Procedure     | A battery contains a sequence of mini games. A scene index is maintained to know which scene is current. Load next scene increments the index and loads the next scene.
+Outcome       | Current scene is unloaded and next scene is loaded. 
+
+PUC B-9       | Event: Get Current Scene
+--------------|--------------------------------
+Trigger       | Battery is started or mini-game requests current scene.
+Preconditions | Battery is running.
+Procedure     | Get current scene based on the index. Scenes are named.
+Outcome       | Return current scene.
+
+PUC B-10      | Event: Game Name List
+--------------|--------------------------------
+Trigger       | Battery is started.
+Preconditions | Battery is running.
+Procedure     | Get the list of games that will be run during the battery.
+Outcome       | Players can see what games they will have to play.
+
+PUC B-11      | Event: Write Config
+--------------|--------------------------------
+Trigger       | Battery is ended.
+Preconditions | Battery is running.
+Procedure     | Write the current Battery's configuration and player data to file.
+Outcome       | A JSON file will be created in Output Path which contains Battery configuration data and player data.
+
+PUC D-1       | Event: Read Data
 --------------|--------------------------------
 Trigger       | Select JSON file to read.
 Preconditions | Data Manager is running
 Procedure     | Launch Data Manager, select JSON file to read.
 Outcome       | Parses JSON file and either succeeds or fails with a message.
 
-PUC No. 23    | Event: Present Data
+PUC D-2       | Event: Present Data
 --------------|--------------------------------
 Trigger       | Select present data
-Preconditions | Data Manager is running. JSON is file is read.
-Procedure     | Launch Data Manager, read JSON file data, select present.
+Preconditions | JSON is file is read.
+Procedure     | read JSON file data, present data.
 Outcome       | Present the data from the parsed JSON file in an organized way.
+
 
 ### 3.1 External Interfaces
 
