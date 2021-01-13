@@ -177,14 +177,14 @@ Completed | Work                          | Description
 ✅ | Design Mini Game 2             | Feeder game. Measure updating working memory. Create a game objective that requires an NPC to choose which food - they want to eat, player has to remember and feed them. Choose which assets to use
 ✅ | Design Mini Game 3             | Rockstar game. Measures divided attention. Create a game objective that requires the player put on a good show while interacting with technical problems that could ruin it. Choose which assets to use.
 ✅ | Design Metric Modules          | Create metric modules that games can use the measure the specific abilities they wish to record.
-✅ | Design Data Manager            | Take data created from battery and organize it for use for researchers. 
+✅ | Design Data Presentation       | Take data created from battery and present it in such a way that it is easy for researchers to use. 
 ✅ | Design Document                | After reflecting on the good and bad decisions from the prototype, redesign prototype using data collected to more accurately measure targeted cognitive and physical abilities of that particular game. Formalize a list of design decisions for games 2, 3 the battery module, metric modules and data manager. 
 ✅ | Create Mini Game 1             | Mostly complete from prototype 1. Make any refinements needed.
 ✅ | Create Mini Game 2             | Make a prototype game 2 from design document.
 ⬜️ | Create Mini Game 3             | Make a prototype game 3 from design document.
 ✅ | Create Metric Modules          | Create sufficient metric modules in order to capture the basic requirements from game 1, 2, and 3.
 ✅ | Create Battery Module          | Battery module should be able to load a new battery and run game 1, 2, 3 in sequence, end battery and output recorded data.
-⬜️ | Create Data Manager            | Implement data manger from design.
+⬜️ | Create Data Presentation       | Implement data presentation layer from design.
 ✅ | Prototype 2.0                  | Prototype 2.0 should be able to run a battery module, run the three games, have each game output meaningful player ability performance data, end the battery and then the data manager should be able to present that data in a meaningful way. 
 ⬜️ | Internal and External Testing  | UX testing will be done on the feature complete mini game and there will be a review of its code quality. Test whether players can complete a battery and understand how to play each mini game and can successfully do so. Attempt to see if the data collected matches with the tester's perceived performance of their abilities.
 ⬜️ | Polish Games Elements          | Add bells and whistles to the games to make them feel more like games and less like tests.
