@@ -267,6 +267,7 @@ The Battery module will output a copy of the JSON file used as input with additi
 * exception: `IOException`
 
 __Local Functions__
+
 `Awake` : Don't destroy Battery on scene change.
 
 `WriteJSONToFile(path, filename, json)`: System.IO.File.WriteAllText(path + filename, json);
