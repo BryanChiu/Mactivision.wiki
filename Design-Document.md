@@ -147,22 +147,29 @@ Battery
 ### Syntax
 
 #### __Exported Constants__
-JSON\_BATTERY\_FILENAME
+JSON\_BATTERY\_OUTPUT\_PATH
 
 #### __Exported Types__
 None
 
 #### __Exported Access Programs__
 
-| Routine Name  | IN     | Out  | Exceptions                |
-|---------------|--------|------|---------------------------|
-|`LoadBattery`  | string |      | `FileNotFoundException`   | 
-|`StartBattery` |        |      |                           | 
-|`LoadGame`     | ℕ      | 𝔹    | `SceneCouldNotBeLoaded`   | 
-|`UnloadGame`   | ℕ      | 𝔹    | `SceneCouldNotBeUnloaded` | 
-|`EndBattery`   |        | JSON | `IOException`             |
-|`OnGUI`        |        |      |                           |
-|`Start`        |        |      |                           |
+| Routine Name       | IN     | Out    | Exceptions                |
+|--------------------|--------|--------|---------------------------|
+|`LoadBattery`       | string |        | `IOException`             | 
+|`StartBattery`      |        |        | `IOException`             | 
+|`EndBattery`        |        | JSON   | `IOException`             | 
+|`LoadScene`         | string | 𝔹      | `SceneCouldNotBeLoaded`   | 
+|`LoadBattery`       | string |        | `JsonException`           |
+|`Start`             |        |        |                           |
+|`GetGameName`       |        | string |                           |
+|`GetOutputPath`     |        | string |                           |
+|`GetCurrentConfig`  |        | string |                           |
+|`WriteJSONToFile`   | string, string, string | JSON | `IOException` |
+|`SetPlayerName`     | string |        |                           |
+|`GetCurrentScene`   |        | string |                           |
+|`GetGameList`       |        | List<string> |                     | 
+|`WriteExampleConfig`|        | JSON   | `IOException`             |
 
 ### Semantics
 
@@ -170,12 +177,17 @@ None
 window: The game window
 
 #### __State Variables__
-`battery`: JSONBattery 
-`player_name`: string 
-`completed`: 𝔹 
-`current_game`: ℕ  
-`start_time`: DateTime  
-`end_time`: DateTime 
+`Battery`: Static Instance 
+`StartScene`: Scene 
+`EndScene`: Scene 
+`Config`: BatteryConfig   
+`ConfigFile`: JSON Text 
+`Scene Index`: ℕ 
+`OuputFolderPath`: string 
+`OuputFolderName`: string 
+`StartTime`: string 
+`EndTime`: string 
+`PlayerName`: string 
 
 #### __Assumptions__
 Battery is also a scene in unity. It is the primary scene and will load and unload other scenes (the games). Because Battery is a scene, Unity will automatically construct the object and then call Start(), therefore Start will act as the constructor. The `battery` variable will need to be available for each game as a global. 
@@ -189,48 +201,75 @@ The Battery module will output a copy of the JSON file used as input with additi
 
 #### __Access Routine Semantics__
 
-`LoadBattery(filename)`:
-* transition: `battery` := `loadJSON(filename)`
+`LoadBattery(BatteryConfig)`:
+* transition: `Config` := `loadJSON(filename)`
 * output: None
-* exception: `FileNotFoundException`
+* exception: `IOException`
 
 `Start()`:
-* transition: `completed` := `false`, `current_game` := `0`, `player_name` := `""`
-* output: None
-* exception: `FileNotFoundException`
-
-`OnGUI()`:
-* transition: `window` := Show battery start screen which allows player to input their name and start the battery by hitting a GUI button. `player_name := input`
+* transition: `OutputFolderPath`
 * output: None
 * exception: None
 
-`StartBattery()`:
-* transition: `current_game` := `1`, `start_time := DateTime.Now`
-* output: None 
+`GetGameName()`:
+* transition: None
+* output: string
 * exception: None
 
-`LoadGame(game)`:
-* transition: `current\_game` := `game`, `window` := Show loaded scene
+`GetOutputPath()`:
+* transition: None
+* output: string 
+* exception: None
+
+`GetCurrentConfig()`:
+* transition: None
+* output: string 
+* exception: None
+
+`LoadScene(scene)`:
+* transition: None
 * output: None 
 * exception: `SceneCouldNotBeLoaded`
 
-`UnloadGame(game)`:
-* transition: `current_game` := `0`
-* output: None 
-* exception: `SceneCouldNotBeUnloaded` 
+`StartBattery(game)`:
+* transition: `StartTime`, `OutputFolderName`
+* output: `Output Folder Created` 
+* exception: `IOException` 
 
 `EndBattery()`:
-* transition: `completed` := `true`, `end_time` := `DateTime.Now`
+* transition: `EndTime`
 * output: `JSON` 
 * exception: `IOException`
 
+`SetPlayerName(name)`:
+* transition: `PlayerName` := `name`
+* output: None 
+* exception: None
+
+`LoadNextScene()`:
+* transition: `SceneIndex` := `SceneIndex + 1`
+* output: `LoadScene` 
+* exception: None
+
+`GetCurrentScene()`:
+* transition: None
+* output: string 
+* exception: None
+
+`GetGameList()`:
+* transition: None
+* output: List<string> 
+* exception: None
+
+`WriteExampleConfig()`:
+* transition: None
+* output: `BatteryConfig JSON File`
+* exception: `IOException`
+
 __Local Functions__
+`Awake` : Don't destroy Battery on scene change.
 
-`loadScenes(battery)`: ∀ game : battery.games | SceneManager.LoadScene(game, LoadSceneMode.Additive);
-
-`loadJSON(filename)`: JsonConvert.DeserializeObject<JSONBattery>(File.ReadAllText(filename))
-
-`writeJSON(filename)`: File.WriteAllText(filename, JsonConvert.SerializeObject(battery))
+`WriteJSONToFile(path, filename, json)`: System.IO.File.WriteAllText(path + filename, json);
 
 ## 4.2 Minigame Modules
 
