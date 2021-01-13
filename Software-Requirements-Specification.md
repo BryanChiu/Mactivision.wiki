@@ -275,6 +275,8 @@ We estimate that the time saved when using pre-made assets like these will be su
 
 [Free Platform Game Assets](https://assetstore.unity.com/packages/2d/environments/free-platform-game-assets-85838) Unity package will be used as the primary source of game graphics for the mini games. The red character will be used as the avatar for the player across multiple mini games.
 
+[Free Sound Effects](https://freesound.org/) Audio clips are used in the mini games to create sound effects.
+
 ### 2.6 Apportioning of Requirements
 
 There are four software elements that will make up this project: the mini-games, battery module, the metric modules and data manager. The following table shows how functions are split up between the two software elements:
