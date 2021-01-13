@@ -226,10 +226,13 @@ __Battery Module__
 * Start battery
 * Load and unload mini games in the sequence defined by administrators.
 * Stop battery.
+* Takes the collected JSON data from a completed battery and organizes data by mini game and by metrics measured during that particular game.
+* Each game is a sub set of a battery.
+* Each metric is a sub set of a game.
 
 __Metric Modules__
 * Each module records one metric attempting to capture a cognitive or motor ability.
-* A module is responsibly for outputing recorded into an JSON file the particular game it is being used in.
+* A module is responsibly for outputting recorded into an JSON file the particular game it is being used in.
 * Multiple modules may be used to capture one cognitive or motor ability depending on the abilities difficulty in being measured.
 * Multiple modules can be used by a single game.
 
@@ -240,14 +243,11 @@ __Mini-Games__
   * Perform inputs on their controller to play the mini-game
 * The mini-game will display the game to the user, as well as play all sounds to the user
 * The mini-game will record data about each play through of the game using metric modules
-  * That data will be sent to the backend to be processed
+  * That data will be sent to the back-end to be processed
   * This data will NOT be presented to the user
 * With some mini-games, the user will have more than one controller option; these mini-games will recognize and use alternative controllers
 
-__Data Manager__
-* Takes the collected JSON data from a completed battery and organizes data by mini game and by metrics measured during that particular game.
-* Each game is a sub set of a battery.
-* Each metric is a sub set of a game.
+__Data Presentation__
 * Metric data will be organized and presented in a readable form.
 
 ### 2.3 Product Constraints
