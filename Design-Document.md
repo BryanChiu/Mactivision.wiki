@@ -8,8 +8,6 @@
  * Michael Tee
  * Sijie Zhou
 
-2020-11-18
-
 # Introduction 
 
 This document provides design documentation to be used to aid in the software development of Mactivision's Mini-game project. It details design descisions and rationales for choosing those descisions.
