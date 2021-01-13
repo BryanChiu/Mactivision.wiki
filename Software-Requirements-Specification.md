@@ -168,30 +168,30 @@ This document contains the functional and non functional requirements for the Ma
 
 This project needs the following steps to be done:
 
-Work                           | Description
--------------------------------|----------------------
-Requirements Specification     | Complete SRS document.
-Prototype                      | Half of the group works on the metric modules and the other half creates one mini game that showcases the interaction between the player and the game and the game and the data manager. 
-Design Battery Module          | Battery administrates the battery of mini games.
-Design Mini Game 1             | Digger game. Measure finger button key presses. Create a game objective that requires mashing. Choose which assets to use.
-Design Mini Game 2             | Feeder game. Measure updating working memory. Create a game objective that requires an NPC to choose which food they want to eat, player has to remember and feed them. Choose which assets to use
-Design Mini Game 3             | Rockstar game. Measures divided attention. Create a game objective that requires the player put on a good show while interacting with technical problems that could ruin it. Choose which assets to use.
-Design Metric Modules          | Create metric modules that games can use the measure the specific abilities they wish to record.
-Design Data Manager            | Take data created from battery and organize it for use for researchers. 
-Design Document                | After reflecting on the good and bad decisions from the prototype, redesign prototype using data collected to more accurately measure targeted cognitive and physical abilities of that particular game. Formalize a list of design decisions for games 2, 3 the battery module, metric modules and data manager. 
-Create Mini Game 1             | Mostly complete from prototype 1. Make any refinements needed.
-Create Mini Game 2             | Make a prototype game 2 from design document.
-Create Mini Game 3             | Make a prototype game 3 from design document.
-Create Metric Modules          | Create sufficient metric modules in order to capture the basic requirements from game 1, 2, and 3.
-Create Battery Module          | Battery module should be able to load a new battery and run game 1, 2, 3 in sequence, end battery and output recorded data.
-Create Data Manager            | Implement data manger from design.
-Prototype 2.0                  | Prototype 2.0 should be able to run a battery module, run the three games, have each game output meaningful player ability performance data, end the battery and then the data manager should be able to present that data in a meaningful way. 
-Internal and External Testing  | UX testing will be done on the feature complete mini game and there will be a review of its code quality. Test whether players can complete a battery and understand how to play each mini game and can successfully do so. Attempt to see if the data collected matches with the tester's perceived performance of their abilities.
-Polish Games Elements          | Add bells and whistles to the games to make them feel more like games and less like tests.
-Extra Time                     | If time allows create more mini games and or create better data visualization.
-Final Version                  | Battery, games, metric modules and data manager are complete and decoupled from mini games. A battery can be run and customized by researchers without the help for the developers.
-Internal Demo                  | Externally test the games with friends and family to make sure there are no bugs or glaring omissions.
-Capstone Day Showcase          | Showcase the mini games on Capstone day.
+Completed | Work                          | Description
+----------|-------------------------------|----------------------
+- [x] | Requirements Specification     | Complete SRS document.
+- [x] | Prototype                      | Half of the group works on the metric modules and the other half creates one mini game that showcases the interaction between the player and the game and the game and the data manager. 
+- [x] | Design Battery Module          | Battery administrates the battery of mini games.
+- [x] | Design Mini Game 1             | Digger game. Measure finger button key presses. Create a game objective that requires mashing. Choose which assets to use.
+- [x] | Design Mini Game 2             | Feeder game. Measure updating working memory. Create a game objective that requires an NPC to choose which food - they want to eat, player has to remember and feed them. Choose which assets to use
+- [x] | Design Mini Game 3             | Rockstar game. Measures divided attention. Create a game objective that requires the player put on a good show while interacting with technical problems that could ruin it. Choose which assets to use.
+- [x] | Design Metric Modules          | Create metric modules that games can use the measure the specific abilities they wish to record.
+- [x] | Design Data Manager            | Take data created from battery and organize it for use for researchers. 
+- [x] | Design Document                | After reflecting on the good and bad decisions from the prototype, redesign prototype using data collected to more accurately measure targeted cognitive and physical abilities of that particular game. Formalize a list of design decisions for games 2, 3 the battery module, metric modules and data manager. 
+- [x] | Create Mini Game 1             | Mostly complete from prototype 1. Make any refinements needed.
+- [x] | Create Mini Game 2             | Make a prototype game 2 from design document.
+- [ ] | Create Mini Game 3             | Make a prototype game 3 from design document.
+- [x] | Create Metric Modules          | Create sufficient metric modules in order to capture the basic requirements from game 1, 2, and 3.
+- [x] | Create Battery Module          | Battery module should be able to load a new battery and run game 1, 2, 3 in sequence, end battery and output recorded data.
+- [ ] | Create Data Manager            | Implement data manger from design.
+- [x] | Prototype 2.0                  | Prototype 2.0 should be able to run a battery module, run the three games, have each game output meaningful player ability performance data, end the battery and then the data manager should be able to present that data in a meaningful way. 
+- [ ] | Internal and External Testing  | UX testing will be done on the feature complete mini game and there will be a review of its code quality. Test whether players can complete a battery and understand how to play each mini game and can successfully do so. Attempt to see if the data collected matches with the tester's perceived performance of their abilities.
+- [ ] | Polish Games Elements          | Add bells and whistles to the games to make them feel more like games and less like tests.
+- [ ] |Extra Time                     | If time allows create more mini games and or create better data visualization.
+- [ ] | Final Version                  | Battery, games, metric modules and data manager are complete and decoupled from mini games. A battery can be run and customized by researchers without the help for the developers.
+- [ ] | Internal Demo                  | Externally test the games with friends and family to make sure there are no bugs or glaring omissions.
+- [ ] | Capstone Day Showcase          | Showcase the mini games on Capstone day.
 
 __Mini Game Inspirations:__
 
