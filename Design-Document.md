@@ -84,6 +84,7 @@ Table of Contents
 |Name | Date       | Reason For Changes  | Version |
 |-----|------------|---------------------|---------|
 |Team | 2020-11-18 | Initial Release     | 1.0     |
+|Team | 2020-01-13 | Prototype 2         | 2.0     |
 
 # 1. Anticipated Changes
 
