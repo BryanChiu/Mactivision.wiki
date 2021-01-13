@@ -293,7 +293,7 @@ There are four software elements that will make up this project: the mini-games,
 | Send gameplay data to the metric modules            | Mini-game             |
 | Process the gameplay and rendering logic            | Mini-game             |
 | Output data in JSON format                          | Metric Modules        |
-| * Provide data in a graphical format                | Data Manager          |
+| * Provide data in a graphical format                | Data Presentation     |
 
 There are some requirements that will be designed and implemented only if there is time at the end of the project life cycle. These include
 * __Output data in a graphical format__
