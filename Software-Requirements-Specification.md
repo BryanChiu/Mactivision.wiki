@@ -56,8 +56,9 @@ Table of Contents
 | Name | Date              | Reason For Changes                | Version   |
 | ---- | ----------------- | --------------------------------- | --------- |
 | Team | October 19, 2020  | First Version                     | 1.0.0     |
-| Mike | November 12, 2020 | Updates from design document      | 1.1.0     |
-| Mike | November 18, 2020 | More updates from design document | 1.2.0     |
+| Team | November 12, 2020 | Updates from design document      | 1.1.0     |
+| Team | November 18, 2020 | More updates from design document | 1.2.0     |
+| Team | January 1, 2020   | Prototype 2 updates               | 2.0.0     |
 
 ## 1. Introduction
 This section will provide an overview of the entire document.
