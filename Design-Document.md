@@ -54,6 +54,8 @@ Table of Contents
       * 4.4.3.1 [Digger Performance Module](#4431-digger-performance-module)
       * 4.4.3.2 [Feeder Performance Module](#4432-feeder-performance-module)
       * 4.4.3.3 [Rockstar Performance Module](#4433-rockstar-performance-module)
+   * 4.5 [Start Screen Module](#45-start-screen-module)
+   * 4.6 [End Screen Module](#46-end-screen-module)
 * 5 [Traceability Matrix](#5-traceability-matrix)
 * 6 [List of Changes to SRS](#6-list-of-changes-to-srs)
 * 7 [Module Relationship Diagram](#7-module-relationship-diagram)
