@@ -1747,29 +1747,29 @@ Table #1 Functional requirements and descriptions from [SRS](https://github.com/
 | F-17 | Physics Manager. |
 
 Table #2 Traceability Matrix between functional requirements and modules
-| Functional Requirements | Module Name |
-|-------------------------|-------------|
-| F-9 | Battery Module |
-| F-12 | Abstract Level Manager Module|
-| F-1, F-2, F-3, F-4, F-5, F-6, F-7, F-8, F-11, F-15 | Digger Level Manager Module |
-| F-5 | Player Controller Module |
-| F-1, F-11, F-15 | Ground Breaker Module |
-| F-12, F-16 | Chest Animator Module |
-| F-1, F-2, F-3, F-4, F-5, F-6, F-7, F-8, F-11, F-15 | Feeder Level Manager Module |
-| F-2, F-15 | Food Dispenser Module |
-| F-1, F-2, F-3, F-4, F-5, F-6, F-7, F-10, F-14, F-16 | Rockstar Level Manager Module |
-| F-10 | Spotlight Module |
-| F-1, F-5, F-7, F-15 | Rockstar Module |
-| F-16 | Meter Module |
-| F-2 | Abstract Metric Event Module |
-| F-1, F-2 | Button Pressing Event Module |
-| F-1, F-2, F-7 | Position Event Module |
-| F-1, F-6 | Memory Choice Event Module |
-| F-6, F-13, F-14 | Abstract Metric Module |
-| F-1, F-13 | Button Pressing Metric Module |
-| F-1, F-2, F-7, F-13 | Position Metric Module |
-| F-1, F-2, f-6, F-7, F-13 | Memory Choice Metric Module |
-| F-13 | Metric JSON Writer Module |
+| Module Name                    | Code      | Requirements         |
+|--------------------------------|-----------|----------------------|
+| Battery Module                 | Commit    | F-9 |
+| Abstract Level Manager Module  | Commit    | F-12 |
+| Digger Level Manager Module    | Commit    | F-1, F-2, F-3, F-4, F-5, F-6, F-7, F-8, F-11, F-15 |
+| Player Controller Module       | Commit    | F-5 |
+| Ground Breaker Module          | Commit    | F-1, F-11, F-15 |
+| Chest Animator Module          | Commit    | F-12, F-16 |
+| Feeder Level Manager Module    | Commit    | F-1, F-2, F-3, F-4, F-5, F-6, F-7, F-8, F-11, F-15 |
+| Food Dispenser Module          | Commit    | F-2, F-15 |
+| Rockstar Level Manager Module  | Commit    | F-1, F-2, F-3, F-4, F-5, F-6, F-7, F-10, F-14, F-16 |
+| Spotlight Module               | Commit    | F-10 |
+| Rockstar Module                | Commit    | F-1, F-5, F-7, F-15 |
+| Meter Module                   | Commit    | F-16 |
+| Abstract Metric Event Module   | Commit    | F-2 |
+| Button Pressing Event Module   | Commit    | F-1, F-2 |
+| Position Event Module          | Commit    | F-1, F-2, F-7 |
+| Memory Choice Event Module     | Commit    | F-1, F-6 |
+| Abstract Metric Module         | Commit    | F-6, F-13, F-14 |
+| Button Pressing Metric Module  | Commit    | F-1, F-13 |
+| Position Metric Module         | Commit    | F-1, F-2, F-7, F-13 |
+| Memory Choice Metric Module    | Commit    | F-1, F-2, f-6, F-7, F-13 |
+| Metric JSON Writer Module      | Commit    | F-13 |
 
 # 6. List of Changes to SRS
 
