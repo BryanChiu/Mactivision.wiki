@@ -1751,13 +1751,13 @@ None
 #### Environment Variables
 
 #### __State Variables__
-`StartButton`: Button 
-`PlayerInput`: InputField 
-`GameList`: Text 
-`GenerateButton`: Button   
-`ConfigDropdown`: Dropdown
-`ConfigDropDownSelected`: Text 
-`ConfigIsLoaded`: Bool 
+`StartButton`: Button  
+`PlayerInput`: InputField  
+`GameList`: Text  
+`GenerateButton`: Button  
+`ConfigDropdown`: Dropdown  
+`ConfigDropDownSelected`: Text  
+`ConfigIsLoaded`: Bool  
 
 #### __Assumptions__
 Scene created in Unity using Unity's built in GUI components.
