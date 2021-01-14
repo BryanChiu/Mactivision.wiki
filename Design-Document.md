@@ -1721,7 +1721,120 @@ This module calculates scores based on the _Rockstar Minigame_ data entered in `
 * transition: none
 * output: `JSON`
 * exception: none
-# 5. List of Changes to SRS
+
+## 4.5 Start Screen Module
+This module handles the Battery start screen GUI. It displays configurations for developers and a start button for players and field for the player to input their name.
+
+### Module inherits MonoBehaviour
+StartScreen 
+
+### Uses
+`System.Collections`,
+`System.Collections.Generic`,
+`UnityEngine`,
+`UnityEngine.UI`,
+`UnityEngine.SceneManagement`
+
+### Syntax
+
+#### __Exported Constants__
+None
+
+#### __Exported Types__
+None
+
+#### __Exported Access Programs__
+None
+
+### Semantics
+
+#### Environment Variables
+
+#### __State Variables__
+`StartButton`: Button 
+`PlayerInput`: InputField 
+`GameList`: Text 
+`GenerateButton`: Button   
+`ConfigDropdown`: Dropdown
+`ConfigDropDownSelected`: Text 
+`ConfigIsLoaded`: Bool 
+
+#### __Assumptions__
+Scene created in Unity using Unity's built in GUI components.
+
+#### __Design Decisions__
+This screen should introduce the player to the battery. It will ask for the player's name and will start the battery when the user hits the submit button. The screen will also show GUI components for developer tools like picking battery configurations and generating new configuration, which should improve development time.
+
+#### __Access Routine Semantics__
+
+`Start()`
+* transition: `ConfigIsLoaded` := `false`, `StartButton.interactable` := `false`
+* output: None
+* exception: None
+
+`ConfigDropdownChange()`
+* transition: `ConfigIsLoaded`
+* output: Bool
+* exception: None
+
+`GenerateButtonClicked()`
+* transition: None
+* output: Battery.Instance.WriteExampleConfig()
+* exception: None
+
+`ListGames()`
+* transition: `GameList`
+* output: String
+* exception: None
+
+`PlayerInputOnChange()`
+* transition: `StartButton.interactable`
+* output: Bool
+* exception: None
+
+`StartButtonClicked()`
+* transition: None
+* output: Battery.Instance.LoadNextScene()
+* exception: None
+
+## 4.6 End Screen Module
+This module handles the GUI to load and start Battery's for the player and developers.
+
+### Module inherits MonoBehaviour
+EndScreen 
+
+### Uses
+`System.Collections`,
+`System.Collections.Generic`,
+`UnityEngine`,
+
+### Syntax
+
+#### __Exported Constants__
+None
+
+#### __Exported Types__
+None
+
+#### __Exported Access Programs__
+None
+
+### Semantics
+
+#### Environment Variables
+
+#### __Assumptions__
+Scene created in Unity using Unity's built in GUI components.
+
+#### __Design Decisions__
+This is the last scene the user will see. The screen/scene should let the player knowt the battery is completed and thank the player for participating. This scene will also trigger the Battery module to stop and output the current player and battery configuration data into the output folder specificed by the Battery module. 
+
+#### __Access Routine Semantics__
+
+`Start()`
+* transition: 
+* output: Battery.Instance.EndBattery()
+* exception: None
 
 # 5. Traceability Matrix
 
