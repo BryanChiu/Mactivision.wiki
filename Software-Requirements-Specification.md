@@ -682,15 +682,15 @@ Administrators will interface with the Data Manager which will be used to parse 
 
 ID F-1         | Type: Functional 
 ---------------|----------------------------------------------------------------
-PUC: 3         | Originator: Team
+PUC: M-4,5,6     | Originator: Team
 Description    | Record input from player.
-Rationale      | In order to measure physical abilities of player, the metric modules need to be able to record input and input states
+Rationale      | In order to measure physical abilities of player, the metric modules need to be able to record input and game states
 Constraints    | The project must support multiple controllers so a controller abstraction will be needed.
 Priority       | Very High
 
 ID F-2         | Type: Functional 
 ---------------|----------------------------------------------------------------
-PUC: 1,2       | Originator: Team
+PUC: M-1,2,3   | Originator: Team
 Description    | Objective Timers and Game Timers. 
 Rationale      | Timers are need to measure the cognitive and physical abilities of the player. Measure how fast or slow the player is.
 Constraints    | Metric modules must coordinate timers with each individual game.
@@ -698,7 +698,7 @@ Priority       | Very High
 
 ID F-3         | Type: Functional 
 ---------------|----------------------------------------------------------------
-PUC: 5         | Originator: Team
+PUC: M-4       | Originator: Team
 Description    | Request the player complete a sequence of inputs. 
 Rationale      | In order to measure the accuracy of the players ability to button mash, alternate inputs and complete input combinations.
 Constraints    | Metric modules must coordinate input sequence with each individual game.
@@ -706,15 +706,15 @@ Priority       | Very High
 
 ID F-4         | Type: Functional 
 ---------------|----------------------------------------------------------------
-PUC: 2,3,4,5   | Originator: Team
-Description    | How close is the player to completing the objective.
-Rationale      | Want to be able to measure how close the player is to completing an objective and record how quickly they complete it and are they improving over time.
+PUC: M-6       | Originator: Team
+Description    | How close is the player to remembering the objective.
+Rationale      | Want to be able to measure how close the player is to remembering an objective and record how quickly they complete it and are they improving over time.
 Constraints    | Metric modules must coordinate with game objectives of each individual game.
 Priority       | Very High
 
 ID F-5         | Type: Functional 
 ---------------|----------------------------------------------------------------
-PUC: 18        | Originator: Team
+PUC: B-3,4,11  | Originator: Team
 Description    | Change player controls during game.
 Rationale      | In order to measure the adaptability of the player when controls change or are newly introduced. 
 Constraints    | Metric modules must coordinate with game control scheme of each individual game.
@@ -722,7 +722,7 @@ Priority       | Medium
 
 ID F-6         | Type: Functional 
 ---------------|----------------------------------------------------------------
-PUC: 20,21     | Originator: Team
+PUC: M-7, B-11 | Originator: Team
 Description    | Output the measurements collected for each game session.
 Rationale      | Required to tune measurement collecting techniques and for overall analyze of player's cognitive and physical abilities.
 Constraints    | Output must be organized enough to be human readable.
@@ -730,7 +730,7 @@ Priority       | Very High
 
 ID F-7         | Type: Functional 
 ---------------|----------------------------------------------------------------
-PUC: 1,2       | Originator: Team
+PUC: M-1,2     | Originator: Team
 Description    | Record the start and end of objectives. How long did the player take and how successful was the player? 
 Rationale      | Since objectives will vary in type and difficulty this is need to contextualize the measurements collected from the player. 
 Constraints    | Metric modules must coordinate with game objectives of each individual game.
@@ -738,23 +738,23 @@ Priority       | Very High
 
 ID F-8         | Type: Functional 
 ---------------|----------------------------------------------------------------
-PUC: 6         | Originator: Team
-Description    | All the player to move around the game world. Allow the game to move the player. 
+PUC: G-1,9     | Originator: Team
+Description    | Allow the player to move around the game world. Allow the game to move the player. 
 Rationale      | Many game types require players are able to move around in the game world.
 Constraints    | Make sure player doesn't go out of bounds.
 Priority       | Very High
 
 ID F-9         | Type: Functional 
 ---------------|----------------------------------------------------------------
-PUC: 7,8       | Originator: Team
+PUC: G-11,12,14,15,16 B-1 | Originator: Team
 Description    | Start and end game.
 Rationale      | Having specific start and end game states provides windows of measurement. Also, lets the player know when the game has started and ended.
 Constraints    | Must have start and end game scenes.
 Priority       | High
 
-ID F-10         | Type: Functional 
+ID F-10        | Type: Functional 
 ---------------|----------------------------------------------------------------
-PUC: 9         | Originator: Team
+PUC: G-2       | Originator: Team
 Description    | Move the camera around the game world.
 Rationale      | Many game types require camera to move around. However, mini games often use a fixed camera.
 Constraints    | Make sure camera doesn't go out of bounds.
@@ -762,7 +762,7 @@ Priority       | Low
 
 ID F-11        | Type: Functional 
 ---------------|----------------------------------------------------------------
-PUC: 10        | Originator: Team
+PUC: G-3,7,8,9 | Originator: Team
 Description    | Move the object around the game world.
 Rationale      | Most game types require non player objects to move around the game world.
 Constraints    | Make sure objects doesn't go out of bounds and are properly created and destroyed to not waste memory.
@@ -770,15 +770,15 @@ Priority       | Very High
 
 ID F-12        | Type: Functional 
 ---------------|----------------------------------------------------------------
-PUC: 19,20     | Originator: Team
+PUC: B-5,8 G-10| Originator: Team
 Description    | Be able to change game scene.
-Rationale      | Need to be able to change between start scene, game scene, end game scene, settings scene and pause scene.
+Rationale      | Need to be able to change between start scene, game scene, end game scene.
 Constraints    | Keep scenes to a minimum to avoid over complicated game.
 Priority       | Very High
 
 ID F-13        | Type: Functional 
 ---------------|----------------------------------------------------------------
-PUC: 22        | Originator: Team
+PUC: B-4, D-1  | Originator: Team
 Description    | Read measurement data from JSON files.
 Rationale      | Measurement data will need to be reviewed for player analyze after the games are completed.
 Constraints    | Requires data models be created.
@@ -786,7 +786,7 @@ Priority       | Medium
 
 ID F-14        | Type: Functional 
 ---------------|----------------------------------------------------------------
-PUC: 23        | Originator: Team
+PUC: M-7, B-6, D-2 | Originator: Team
 Description    | Present data 
 Rationale      | Metric modules will collect data into JSON files. These files will be hard for users to read. Present data should organize and present data in a readable way. 
 Constraints    | Requires parsing JSON files and determining how to present different data for each metric module.
@@ -794,7 +794,7 @@ Priority       | High
 
 ID F-15        | Type: Functional 
 ---------------|----------------------------------------------------------------
-PUC: 10,14,15  | Originator: Team
+PUC: G-7,8,9   | Originator: Team
 Description    | Entity Manager
 Rationale      | Game entities must be created, destroyed, and updated.   
 Constraints    | Must work with in the constraints of Unity API.
@@ -802,7 +802,7 @@ Priority       | Very High
 
 ID F-16        | Type: Functional 
 ---------------|----------------------------------------------------------------
-PUC: 11,12     | Originator: Team
+PUC: G-4,G-5   | Originator: Team
 Description    | Animation Manager
 Rationale      | Allow for animations to exist within the game.
 Constraints    | Must work with in the constraints of Unity API. Animations requires many more assets to act as key frames.
@@ -810,7 +810,7 @@ Priority       | Very High
 
 ID F-17        | Type: Functional 
 ---------------|----------------------------------------------------------------
-PUC: 16        | Originator: Team
+PUC: G-9       | Originator: Team
 Description    | Physics Manager
 Rationale      | In order to have gravity and collision detects there must exist a way to give game entities physics.
 Constraints    | Must work with in the constraints of Unity API. 3D physics is complicated and should be avoided.
