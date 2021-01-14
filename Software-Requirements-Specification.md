@@ -375,8 +375,6 @@ Trigger       | Start of measurement recording.
 Preconditions | A mini-game has started.
 Procedure     | Records date and time for the current mini-game.
 Outcome       | Store start date and time. 
-Design Doc    | [Abstract Level Manager Module](https://github.com/BryanChiu/Mactivision/wiki/Design-Document#420-abstract-level-manager-module)
-Code          | [AbstractMetric](https://github.com/BryanChiu/Mactivision/blob/master/Mactivision%20Mini-Games/Assets/Scripts/Metrics/AbstractMetric.cs)
 
 PUC M-2       | Event: Stop Recording
 --------------|--------------------------------
