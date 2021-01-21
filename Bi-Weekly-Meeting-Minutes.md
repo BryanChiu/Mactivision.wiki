@@ -2,6 +2,7 @@
 * [Meeting 2 - October 23](#mactivision-meeting-2)
 * [Meeting 3 - November 05](#mactivision-meeting-3)
 * [Meeting 4 - November 20](#mactivision-meeting-4)
+* [Meeting 6 - January 21](#mactivision-meeting-6)
 ***
 ### Mactivision Meeting 1
 
@@ -187,3 +188,55 @@ Meeting took place on 2020-11-20 between 2:30 and 2:50 pm.
 * If design document is marked go over what went well and what didn't. What changes need to be made, if any?
 
 ***
+# Mactivision Meeting 6
+
+Meeting took place on 2020-01-21 between 2:30 and 3:20.
+
+## Meeting Agenda
+* Recap last meeting.
+* Discuss meeting times. 
+* Demo our second game, Feeder.
+* Get feedback from our demo to make changes to the game.
+* Discuss the next deliverable (testing).
+* Discuss the start screen, configuration and output data.
+
+## Feeder Game Discussion
+* By player testing with family members, we discovered that game instructions were not clear.
+* The length of the game should be restricted by time because the player may only have a certain amount of time to play.
+* Explore the possibility of changing between time limit vs number of food items to complete game.
+* Object recognition as a sub category. A donut and a bagel. They are two objects that are different categories, but look similar.
+* Measure the errors in the Feeder game where the user couldn't tell the difference between two similar items.
+* 0 to 1 on a similarity on a matrix between different food types. Make up an arbitrary number between the characteristics between foods.
+* Feature decomposition. The silhouette of the object. Who is that pokemon? Similar shape, similar colors, identifying features.
+* If the delta of the choice time and event time is small the first reaction between the food types might be on shapes.
+* Leverage that some of the foods that are already similar to test object recognition.
+* Not required to put the similarity data inside the output because we can just refer to the similarity matrix.
+* Put the similarity matrix in the design document.
+
+## Start Screen
+* Good that we can have multiple battery configurations to choose from.
+* Configurations are good and easy to understand.
+* Put more variables int he configurations.
+* Good that we had a blank configuration generator.
+* User details were unnecessary. Remove player name inputs.
+
+## Testing
+* Discuss player demo testing.
+* Use Unity test runner.
+* Swap with the other mini game project to do player testing?
+* Edit mode tests, and play mode tests.
+* Test did the asset load properly, did the player go out of bounds, etc.
+* Hit run all tests in the editor to automate testing.
+
+## Future Development
+* Store battery configuration files on repo.
+* Bonus: Create a method for pulling the configuration from a server rather than locally.
+* Write better instructions.
+* Fix switching between games. 
+
+## For Next Meeting
+* Should we scale back output presentation layer.
+* More detail on game design number 3.
+* Update on number of total games being developed.
+* Get feedback on player instructions.
+* Show proper switching between games.
