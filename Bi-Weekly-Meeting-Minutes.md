@@ -196,7 +196,7 @@ Meeting took place on 2020-12-04 between 2:30 and 2:40.
 ## Meeting Agenda
 * Prototype 2.
 * Number of games should we create.
-* Meeting Schedules for January
+* Meeting Schedules for January.
 
 ## Prototype 2
 * Discussed what would amount to 2/3 work done.
@@ -207,7 +207,8 @@ Meeting took place on 2020-12-04 between 2:30 and 2:40.
 
 ## Schedules
 * Future meetings will be at 2:30pm on Thursdays every two weeks
-* We can have adhoc meetings in between or reschedule as needed.
+* We can have ad-hoc meetings in between or reschedule as needed.
+* No more meetings until next term.
 
 # Next Meeting
 * Show work done from prototype 2 and get feedback.
@@ -230,7 +231,7 @@ Meeting took place on 2021-01-21 between 2:30 and 3:20.
 * By player testing with family members, we discovered that game instructions were not clear.
 * The length of the game should be restricted by time because the player may only have a certain amount of time to play.
 * Explore the possibility of changing between time limit vs number of food items to complete game.
-* Object recognition as a sub category. A donut and a bagel. They are two objects that are different categories, but look similar.
+* Object recognition as a sub category. A doughnut and a bagel. They are two objects that are different categories, but look similar.
 * Measure the errors in the Feeder game where the user couldn't tell the difference between two similar items.
 * 0 to 1 on a similarity on a matrix between different food types. Make up an arbitrary number between the characteristics between foods.
 * Feature decomposition. The silhouette of the object. Who is that pokemon? Similar shape, similar colors, identifying features.
