@@ -2,6 +2,7 @@
 * [Meeting 2 - October 23](#mactivision-meeting-2)
 * [Meeting 3 - November 05](#mactivision-meeting-3)
 * [Meeting 4 - November 20](#mactivision-meeting-4)
+* [Meeting 5 - December 4](#mactivision-meeting-5)
 * [Meeting 6 - January 21](#mactivision-meeting-6)
 ***
 ### Mactivision Meeting 1
@@ -188,9 +189,34 @@ Meeting took place on 2020-11-20 between 2:30 and 2:50 pm.
 * If design document is marked go over what went well and what didn't. What changes need to be made, if any?
 
 ***
+# Mactivision Meeting 5
+
+Meeting took place on 2020-12-04 between 2:30 and 2:40.
+
+## Meeting Agenda
+* Prototype 2.
+* Number of games should we create.
+* Meeting Schedules for January
+
+## Prototype 2
+* Discussed what would amount to 2/3 work done.
+* We decided on 2/3 games a front end, back end and data presentation.
+
+## Number of games
+* Sasha is good with three, but double check with Instructor.
+
+## Schedules
+* Future meetings will be at 2:30pm on Thursdays every two weeks
+* We can have adhoc meetings in between or reschedule as needed.
+
+# Next Meeting
+* Show work done from prototype 2 and get feedback.
+
+***
+
 # Mactivision Meeting 6
 
-Meeting took place on 2020-01-21 between 2:30 and 3:20.
+Meeting took place on 2021-01-21 between 2:30 and 3:20.
 
 ## Meeting Agenda
 * Recap last meeting.
