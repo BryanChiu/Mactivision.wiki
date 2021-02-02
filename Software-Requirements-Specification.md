@@ -713,7 +713,7 @@ Priority       | Very High
 ID F-5         | Type: Functional 
 ---------------|----------------------------------------------------------------
 PUC: B-3,4,11  | Originator: Team
-Description    | Save different configurations for each game after battery.
+Description    | Use different configurations for each game.
 Rationale      | Allows researcher to change the functionality of the game to improve tests.
 Constraints    | Make sure configurations are valid.
 Priority       | Medium
