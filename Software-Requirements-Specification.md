@@ -680,7 +680,7 @@ Administrators will interface with the Data Manager which will be used to parse 
 
 ID F-1         | Type: Functional 
 ---------------|----------------------------------------------------------------
-PUC: M-4,5,6     | Originator: Team
+PUC: M-4,5,6   | Originator: Team
 Description    | Record input from player.
 Rationale      | In order to measure physical abilities of player, the metric modules need to be able to record input and game states
 Constraints    | The project must support multiple controllers so a controller abstraction will be needed.
@@ -689,33 +689,33 @@ Priority       | Very High
 ID F-2         | Type: Functional 
 ---------------|----------------------------------------------------------------
 PUC: M-1,2,3   | Originator: Team
-Description    | Objective Timers and Game Timers. 
-Rationale      | Timers are need to measure the cognitive and physical abilities of the player. Measure how fast or slow the player is.
+Description    | Record start and end times for each game.
+Rationale      | Timers are needed to measure the cognitive and physical abilities of the player. Measure how fast or slow the player is.
 Constraints    | Metric modules must coordinate timers with each individual game.
 Priority       | Very High
 
 ID F-3         | Type: Functional 
 ---------------|----------------------------------------------------------------
 PUC: M-4       | Originator: Team
-Description    | Request the player complete a sequence of inputs. 
-Rationale      | In order to measure the accuracy of the players ability to button mash, alternate inputs and complete input combinations.
-Constraints    | Metric modules must coordinate input sequence with each individual game.
+Description    | Show instruction screen
+Rationale      | Display input instructions on which inputs are required to play the a game.
+Constraints    | Instructions should be understandable.
 Priority       | Very High
 
 ID F-4         | Type: Functional 
 ---------------|----------------------------------------------------------------
 PUC: M-6       | Originator: Team
-Description    | How close is the player to remembering the objective.
-Rationale      | Want to be able to measure how close the player is to remembering an objective and record how quickly they complete it and are they improving over time.
-Constraints    | Metric modules must coordinate with game objectives of each individual game.
+Description    | Show end screen that game has ended.
+Rationale      | Notify to the player that the game has ended and they can hit a key when ready to go to the next game.
+Constraints    | Don't want the user to accidently skip the introduction of the next scene.
 Priority       | Very High
 
 ID F-5         | Type: Functional 
 ---------------|----------------------------------------------------------------
 PUC: B-3,4,11  | Originator: Team
-Description    | Change player controls during game.
-Rationale      | In order to measure the adaptability of the player when controls change or are newly introduced. 
-Constraints    | Metric modules must coordinate with game control scheme of each individual game.
+Description    | Save different configurations for each game after battery.
+Rationale      | Since objectives will vary in type and difficulty this is need to contextualize the measurements collected from the player. 
+Constraints    | Where to save confiugrations so they don't overwrite each other. Make sure configurations are valid.
 Priority       | Medium
 
 ID F-6         | Type: Functional 
@@ -726,7 +726,7 @@ Rationale      | Required to tune measurement collecting techniques and for over
 Constraints    | Output must be organized enough to be human readable.
 Priority       | Very High
 
-ID F-7         | Type: Functional 
+* ID F-7         | Type: Functional 
 ---------------|----------------------------------------------------------------
 PUC: M-1,2     | Originator: Team
 Description    | Record the start and end of objectives. How long did the player take and how successful was the player? 
@@ -734,7 +734,7 @@ Rationale      | Since objectives will vary in type and difficulty this is need 
 Constraints    | Metric modules must coordinate with game objectives of each individual game.
 Priority       | Very High
 
-ID F-8         | Type: Functional 
+*ID F-8         | Type: Functional 
 ---------------|----------------------------------------------------------------
 PUC: G-1,9     | Originator: Team
 Description    | Allow the player to move around the game world. Allow the game to move the player. 
