@@ -742,7 +742,7 @@ Rationale      | Many game types require players are able to move around in the 
 Constraints    | Make sure player doesn't go out of bounds.
 Priority       | Very High
 
-ID F-9         | Type: Functional 
+*ID F-9         | Type: Functional 
 ---------------|----------------------------------------------------------------
 PUC: G-11,12,14,15,16 B-1 | Originator: Team
 Description    | Start and end game.
@@ -750,7 +750,7 @@ Rationale      | Having specific start and end game states provides windows of m
 Constraints    | Must have start and end game scenes.
 Priority       | High
 
-ID F-10        | Type: Functional 
+*ID F-10        | Type: Functional 
 ---------------|----------------------------------------------------------------
 PUC: G-2       | Originator: Team
 Description    | Move the camera around the game world.
@@ -761,7 +761,7 @@ Priority       | Low
 ID F-11        | Type: Functional 
 ---------------|----------------------------------------------------------------
 PUC: G-3,7,8,9 | Originator: Team
-Description    | Move the object around the game world.
+Description    | Player input changes game state.
 Rationale      | Most game types require non player objects to move around the game world.
 Constraints    | Make sure objects doesn't go out of bounds and are properly created and destroyed to not waste memory.
 Priority       | Very High
@@ -769,12 +769,12 @@ Priority       | Very High
 ID F-12        | Type: Functional 
 ---------------|----------------------------------------------------------------
 PUC: B-5,8 G-10| Originator: Team
-Description    | Be able to change game scene.
-Rationale      | Need to be able to change between start scene, game scene, end game scene.
-Constraints    | Keep scenes to a minimum to avoid over complicated game.
+Description    | Battery can switch between games.
+Rationale      | A battery contains multiple games, each game is a scene. Use battery to switch between games.
+Constraints    | Be able to load games.
 Priority       | Very High
 
-ID F-13        | Type: Functional 
+**ID F-13        | Type: Functional 
 ---------------|----------------------------------------------------------------
 PUC: B-4, D-1  | Originator: Team
 Description    | Read measurement data from JSON files.
@@ -782,7 +782,7 @@ Rationale      | Measurement data will need to be reviewed for player analyze af
 Constraints    | Requires data models be created.
 Priority       | Medium
 
-ID F-14        | Type: Functional 
+**ID F-14        | Type: Functional 
 ---------------|----------------------------------------------------------------
 PUC: M-7, B-6, D-2 | Originator: Team
 Description    | Present data 
@@ -801,7 +801,7 @@ Priority       | Very High
 ID F-16        | Type: Functional 
 ---------------|----------------------------------------------------------------
 PUC: G-4,G-5   | Originator: Team
-Description    | Animation Manager
+Description    | Player and Entity Animations
 Rationale      | Allow for animations to exist within the game.
 Constraints    | Must work with in the constraints of Unity API. Animations requires many more assets to act as key frames.
 Priority       | Very High
@@ -809,7 +809,7 @@ Priority       | Very High
 ID F-17        | Type: Functional 
 ---------------|----------------------------------------------------------------
 PUC: G-9       | Originator: Team
-Description    | Physics Manager
+Description    | 2D Physics
 Rationale      | In order to have gravity and collision detects there must exist a way to give game entities physics.
 Constraints    | Must work with in the constraints of Unity API. 3D physics is complicated and should be avoided.
 Priority       | Very High
