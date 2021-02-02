@@ -726,7 +726,7 @@ Rationale      | Required to tune measurement collecting techniques and for over
 Constraints    | Output must be organized enough to be human readable.
 Priority       | Very High
 
-* ID F-7         | Type: Functional 
+*ID F-7         | Type: Functional 
 ---------------|----------------------------------------------------------------
 PUC: M-1,2     | Originator: Team
 Description    | Record the start and end of objectives. How long did the player take and how successful was the player? 
