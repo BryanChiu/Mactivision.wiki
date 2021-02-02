@@ -707,15 +707,15 @@ ID F-4         | Type: Functional
 PUC: M-6       | Originator: Team
 Description    | Show end screen that game has ended.
 Rationale      | Notify to the player that the game has ended and they can hit a key when ready to go to the next game.
-Constraints    | Don't want the user to accidently skip the introduction of the next scene.
+Constraints    | Don't want the user to accidentally skip the introduction of the next scene.
 Priority       | Very High
 
 ID F-5         | Type: Functional 
 ---------------|----------------------------------------------------------------
 PUC: B-3,4,11  | Originator: Team
 Description    | Save different configurations for each game after battery.
-Rationale      | Since objectives will vary in type and difficulty this is need to contextualize the measurements collected from the player. 
-Constraints    | Where to save confiugrations so they don't overwrite each other. Make sure configurations are valid.
+Rationale      | Allows researcher to change the functionality of the game to improve tests.
+Constraints    | Make sure configurations are valid.
 Priority       | Medium
 
 ID F-6         | Type: Functional 
@@ -726,12 +726,12 @@ Rationale      | Required to tune measurement collecting techniques and for over
 Constraints    | Output must be organized enough to be human readable.
 Priority       | Very High
 
-*ID F-7         | Type: Functional 
+ID F-7         | Type: Functional 
 ---------------|----------------------------------------------------------------
 PUC: M-1,2     | Originator: Team
-Description    | Record the start and end of objectives. How long did the player take and how successful was the player? 
+Description    | Save different configurations for each game after battery.
 Rationale      | Since objectives will vary in type and difficulty this is need to contextualize the measurements collected from the player. 
-Constraints    | Metric modules must coordinate with game objectives of each individual game.
+Constraints    | Where to save configurations so they don't overwrite each other.
 Priority       | Very High
 
 *ID F-8         | Type: Functional 
