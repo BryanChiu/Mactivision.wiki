@@ -4,6 +4,7 @@
 * [Meeting 4 - November 20](#mactivision-meeting-4)
 * [Meeting 5 - December 4](#mactivision-meeting-5)
 * [Meeting 6 - January 21](#mactivision-meeting-6)
+* [Meeting 7 - February 04](#mactivision-meeting-7)
 ***
 ### Mactivision Meeting 1
 
@@ -267,3 +268,42 @@ Meeting took place on 2021-01-21 between 2:30 and 3:20.
 * Update on number of total games being developed.
 * Get feedback on player instructions.
 * Show proper switching between games.
+
+***
+
+# Mactivision Meeting 7
+
+Meeting took place on 2021-02-04 between 2:30 and 2:50.
+
+# Meeting Schedule
+* Discuss course schedule
+* Discuss stress testing
+* Discuss user testing
+* Discuss battery presentation 
+
+# Schedule
+* Discussed stress testing.
+* Discussed next deliverable.
+
+## Stress Testing
+* Stress test game logic. Are there strategies that the player can do that break the recording.
+* For feeder game, will a player get a better result with just hitting right all the time.
+* Stress test players who are trying to break the intent of the game.
+* Document what you want the player to do and how to prevent them from breaking intent.
+
+## User Testing
+* External testing questionnaire for games.
+* Where the controls responsive and did they respond correctly.
+* In previous years, game projects were playing the game like a program. They have a hard to explaining the play part of the game.
+* Looking for feedback on the game elements. Did they get bored? Was it too long.
+
+## Battery Presentation Discussion
+* Game are preferable to presentation layer. 
+* Scrap the presentation layer favor of more features elsewhere.
+* Tag the ability we think we are measuring in the JSON file data.
+* Easily change path to were the output path is.
+* Multiple output files rather than one large file that would need to be broken up.
+
+## Next Meeting
+* Make sure build compiles to WebGL.
+* See if we can run the build on the Scalability server.
