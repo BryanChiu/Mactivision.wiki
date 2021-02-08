@@ -734,30 +734,6 @@ Rationale      | Since objectives will vary in type and difficulty this is need 
 Constraints    | Where to save configurations so they don't overwrite each other.
 Priority       | Very High
 
-*ID F-8         | Type: Functional 
----------------|----------------------------------------------------------------
-PUC: G-1,9     | Originator: Team
-Description    | Allow the player to move around the game world. Allow the game to move the player. 
-Rationale      | Many game types require players are able to move around in the game world.
-Constraints    | Make sure player doesn't go out of bounds.
-Priority       | Very High
-
-*ID F-9         | Type: Functional 
----------------|----------------------------------------------------------------
-PUC: G-11,12,14,15,16 B-1 | Originator: Team
-Description    | Start and end game.
-Rationale      | Having specific start and end game states provides windows of measurement. Also, lets the player know when the game has started and ended.
-Constraints    | Must have start and end game scenes.
-Priority       | High
-
-*ID F-10        | Type: Functional 
----------------|----------------------------------------------------------------
-PUC: G-2       | Originator: Team
-Description    | Move the camera around the game world.
-Rationale      | Many game types require camera to move around. However, mini games often use a fixed camera.
-Constraints    | Make sure camera doesn't go out of bounds.
-Priority       | Low
-
 ID F-11        | Type: Functional 
 ---------------|----------------------------------------------------------------
 PUC: G-3,7,8,9 | Originator: Team
@@ -773,22 +749,6 @@ Description    | Battery can switch between games.
 Rationale      | A battery contains multiple games, each game is a scene. Use battery to switch between games.
 Constraints    | Be able to load games.
 Priority       | Very High
-
-**ID F-13        | Type: Functional 
----------------|----------------------------------------------------------------
-PUC: B-4, D-1  | Originator: Team
-Description    | Read measurement data from JSON files.
-Rationale      | Measurement data will need to be reviewed for player analyze after the games are completed.
-Constraints    | Requires data models be created.
-Priority       | Medium
-
-**ID F-14        | Type: Functional 
----------------|----------------------------------------------------------------
-PUC: M-7, B-6, D-2 | Originator: Team
-Description    | Present data 
-Rationale      | Metric modules will collect data into JSON files. These files will be hard for users to read. Present data should organize and present data in a readable way. 
-Constraints    | Requires parsing JSON files and determining how to present different data for each metric module.
-Priority       | High
 
 ID F-15        | Type: Functional 
 ---------------|----------------------------------------------------------------
