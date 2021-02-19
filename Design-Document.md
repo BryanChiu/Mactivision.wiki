@@ -906,7 +906,7 @@ This module manages the spotlight. It is moved by the player and displays the sp
 `GetPostition()`
 - output: *out* := `new Vector2(position, 0)`
 
-## 4.2.2.3 Rockstar Module
+## 4.2.3.3 Rockstar Module
 `Rockstar` module inherits Monobehaviour
 
 ### Uses
@@ -967,7 +967,7 @@ This module manages the rockstar. It moves on its own and displays the rockstar 
 `GetPostition()`
 - output: *out* := `new Vector2(position, 0)`
 
-## 4.2.2.4 Meter Module
+## 4.2.3.4 Meter Module
 `Meter` module inherits Monobehaviour
 
 ### Uses
