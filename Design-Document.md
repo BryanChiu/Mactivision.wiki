@@ -851,7 +851,7 @@ This module manages the majority of functionality in the game. `rockstarChangeFr
    | `lvlState`==1 ∧ `e.keyCode`==`upKey`| `lvMetric.recordEvent(new LinearVariable(DateTime.Now, meter.Raise(), meterUpVel, 1))`|
    
 
-## 4.2.2.2 Spotlight Module
+## 4.2.3.2 Spotlight Module
 `Spotlight` module inherits Monobehaviour
 
 ### Uses
