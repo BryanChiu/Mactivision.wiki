@@ -347,3 +347,4 @@ Meeting took place on 2021-02-25 between 2:30 and 3:10.
 * Continue working on Rockstar
 * Updates/fixes based off GitHub issue tracker
 * Report testing on Mac VM server
+* Should document rationale for game design decisions and configurable values
