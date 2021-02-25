@@ -311,7 +311,7 @@ Meeting took place on 2021-02-04 between 2:30 and 2:50.
 
 ***
 
-# Mactivision Meeting 6
+# Mactivision Meeting 8
 
 Meeting took place on 2021-01-21 between 2:30 and 3:20.
 
