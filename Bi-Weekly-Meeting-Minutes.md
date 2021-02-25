@@ -2,7 +2,7 @@
 * [Meeting 2 - October 23](#mactivision-meeting-2)
 * [Meeting 3 - November 05](#mactivision-meeting-3)
 * [Meeting 4 - November 20](#mactivision-meeting-4)
-* [Meeting 5 - December 4](#mactivision-meeting-5)
+* [Meeting 5 - December 04](#mactivision-meeting-5)
 * [Meeting 6 - January 21](#mactivision-meeting-6)
 * [Meeting 7 - February 04](#mactivision-meeting-7)
 * [Meeting 8 - February 25](#mactivision-meeting-8)
@@ -313,7 +313,7 @@ Meeting took place on 2021-02-04 between 2:30 and 2:50.
 
 # Mactivision Meeting 8
 
-Meeting took place on 2021-01-21 between 2:30 and 3:20.
+Meeting took place on 2021-02-25 between 2:30 and 3:10.
 
 ## Meeting Agenda
 * Demonstrated new game, Rockstar
