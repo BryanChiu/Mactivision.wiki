@@ -5,6 +5,7 @@
 * [Meeting 5 - December 4](#mactivision-meeting-5)
 * [Meeting 6 - January 21](#mactivision-meeting-6)
 * [Meeting 7 - February 04](#mactivision-meeting-7)
+* [Meeting 8 - February 25](#mactivision-meeting-8)
 ***
 ### Mactivision Meeting 1
 
@@ -307,3 +308,42 @@ Meeting took place on 2021-02-04 between 2:30 and 2:50.
 ## Next Meeting
 * Make sure build compiles to WebGL.
 * See if we can run the build on the Scalability server.
+
+***
+
+# Mactivision Meeting 6
+
+Meeting took place on 2021-01-21 between 2:30 and 3:20.
+
+## Meeting Agenda
+* Demonstrated new game, Rockstar
+* Discussed Rockstar game design in terms of metrics
+* Got access and access information to McMaster VM server for testing
+* Discussed testable artifact, GitHub issue tracking, and gameplay testing
+* Discussed strategies that could be exploited in the games
+
+## Rockstar Design and Metrics
+* The amount of feedback the player should get when an event needs attention
+* Discussed visual & auditory signals; single notification vs constant signal
+* Concluded that a single visual signal would be best; sound would be too much information
+* Discussed more configurable settings
+
+## McMaster VM server
+* Will be used to test web implementation of the Battery
+* Will report findings and any necessary extra functionality required
+
+## External testing
+* Testers' primary goal is to find bugs
+* Because of the nature of the project, some issues found are not technical, but gameplay related
+* May not be able to get valuable gameplay testing feedback
+
+## Gameplay Strategy Exploits
+* Discussed how the games can be exploited
+* Digger could be played using an auto-clicker
+* For Feeder, what is the result when the player always feeds/always discards food>
+* Assume that players play in good faith (not cheating, and trying their best)
+
+## For Next Meeting
+* Continue working on Rockstar
+* Updates/fixes based off GitHub issue tracker
+* Report testing on Mac VM server
