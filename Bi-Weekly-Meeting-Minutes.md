@@ -338,9 +338,9 @@ Meeting took place on 2021-02-25 between 2:30 and 3:10.
 * May not be able to get valuable gameplay testing feedback
 
 ## Gameplay Strategy Exploits
-* Discussed how the games can be exploited
+* Discussed how the games can be exploited/if there is a dominant strategy
 * Digger could be played using an auto-clicker
-* For Feeder, what is the result when the player always feeds/always discards food>
+* For Feeder, what is the result when the player always feeds/always discards food?
 * Assume that players play in good faith (not cheating, and trying their best)
 
 ## For Next Meeting
