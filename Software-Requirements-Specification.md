@@ -641,7 +641,7 @@ Outcome       | Present the data from the parsed JSON file in an organized way.
 #### 3.1.1 User interfaces
 
 A user launching any of the mini-games in this project should be greeted with a _user ID menu_, followed by a _main menu_ screen. The _user ID menu_ screen will simply contain a text field below a phrase asking the user to enter their _user ID_, with a _Continue_ button below that. This ID is unique to the user and should be given to them prior to them playing the game. An example of this screen is displayed below:
-![](https://github.com/BryanChiu/Mactivision/blob/master/Requirements%20Specification/assets/example_user_id_001.png)
+![](https://github.com/BryanChiu/Mactivision/blob/master/Repo%20Assets/example_user_id_001.png)
 When a user presses the _Continue_ button, the battery module will record
 the user id, and provide the user with the first mini game.
 
@@ -654,17 +654,17 @@ Exit Game | mini-game should exit and the battery module will start the next min
 
 Each mini-game will have a unique gameplay user interface and experience, which will be specified in the future when individual mini-games are being designed. However, all mini-games should share a common start and exit interface in terms of design and style. These interfaces will have similar layouts for any buttons and text; fonts, text sizes, button and title positions, audio, etc., should be consistent across mini-games. 
 
-![Start Screen](https://github.com/BryanChiu/Mactivision/blob/master/Requirements%20Specification/assets/interface_example_of_start_screen.png)
+![Start Screen](https://github.com/BryanChiu/Mactivision/blob/master/Repo%20Assets/interface_example_of_start_screen.png)
 
-![End Screen](https://github.com/BryanChiu/Mactivision/blob/master/Requirements%20Specification/assets/interface_example_of_end_screen.png)
+![End Screen](https://github.com/BryanChiu/Mactivision/blob/master/Repo%20Assets/interface_example_of_end_screen.png)
 
 Mini games should not show error messages to the user if the game encounters an error during play. If a mini games fails it should fail silently, record the failure in the JSON file for that particular battery and the battery should attempt to start the next mini game in the sequence. If the battery module fails let the let the user know so they can relay that information to the administrator. The administrator can make the decision as to whether the battery must be restarted or the data collected so far is sufficient.
 
-![Example Error Message](https://github.com/BryanChiu/Mactivision/blob/master/Requirements%20Specification/assets/example_error_001.png)
+![Example Error Message](https://github.com/BryanChiu/Mactivision/blob/master/Repo%20Assets/example_error_001.png)
 
 The data manager will be used to organize and present recorded player ability data from a completed battery. This data should be presented in such a way that it is readable and understandable. An example below:
 
-![Data Presentation](https://github.com/BryanChiu/Mactivision/blob/master/Requirements%20Specification/assets/interface_example_data_presentation.png)
+![Data Presentation](https://github.com/BryanChiu/Mactivision/blob/master/Repo%20Assets/interface_example_data_presentation.png)
 
 #### 3.1.2 Hardware interfaces
 
@@ -908,11 +908,11 @@ Apr 8  | Capstone Day Showcase
 The following is a design mockup of how the mini games will look like during development.
 When the mini game is running there will be an overlay over the screen or off to the side of the game world, which will display all the measurement data. This will be helpful in tuning the measurement collection methods and will be used in refining the mini game to meet specific cognitive and physical measurement goals of that particular mini games.
 
-![Image of Design MockUp](https://github.com/BryanChiu/Mactivision/blob/master/Requirements%20Specification/assets/proof_of_concept_001.png)
+![Image of Design MockUp](https://github.com/BryanChiu/Mactivision/blob/master/Repo%20Assets/proof_of_concept_001.png)
 
 Below is a proof of concept of the above mock up design. A simple game was created in which the user controls the green square and collects the pink squares. If the player hits a wall they are transported back to the middle of the game world. If the player collects a pink square (food), their food count is increased. The food count represents the player's score. The higher the better. On the left side of the game world an overlay exists displaying some of the measurement data collected during the game. For now, it keeps track of time and number of foods collected and number of times the player has hit the wall. Even from these rudimentary measurements, player analyze can begin. Future iterations of the project will be more feature rich in both game play, presentation and measurement fidelity.  
 
-![Image of Proof of Concept](https://github.com/BryanChiu/Mactivision/blob/master/Requirements%20Specification/assets/mike_game_poc_001.png)
+![Image of Proof of Concept](https://github.com/BryanChiu/Mactivision/blob/master/Repo%20Assets/mike_game_poc_001.png)
 
 The proof of concept is also "playable" online by visiting the link below:
 
@@ -978,27 +978,27 @@ This section will contain useful information regarding the project as a whole, a
 
 __Figure A.1: List of Lower Order Cognitive Abilities for Player Model.__
 
-![](https://github.com/BryanChiu/Mactivision/blob/master/Requirements%20Specification/assets/cognitive_abilities.png)
+![](https://github.com/BryanChiu/Mactivision/blob/master/Repo%20Assets/cognitive_abilities.png)
 
 __Figure A.2: Fine Motor Actions Divided by Body Parts.__
 
-![](https://github.com/BryanChiu/Mactivision/blob/master/Requirements%20Specification/assets/fine_motor_actions.png)
+![](https://github.com/BryanChiu/Mactivision/blob/master/Repo%20Assets/fine_motor_actions.png)
 
 __Figure A.3: Gross Motor Actions by Body Part__
 
-![](https://github.com/BryanChiu/Mactivision/blob/master/Requirements%20Specification/assets/gross_motor_actions.png)
+![](https://github.com/BryanChiu/Mactivision/blob/master/Repo%20Assets/gross_motor_actions.png)
 
 __Figure A.4: Motor Abilities for Video Game Controllers Categorized as Fine Motor, Gross Motor, or Both__
 
 From [6]: __Soraine, S and Carette, J. (2020). Mechanical Experience, Competency Profiles, and Jutsu. Journal of Games, Self, and Society. Vol .2. p. 150 – 207.__
 
-![](https://github.com/BryanChiu/Mactivision/blob/master/Requirements%20Specification/assets/motor_abilities_for_video_game_controllers.png)
+![](https://github.com/BryanChiu/Mactivision/blob/master/Repo%20Assets/motor_abilities_for_video_game_controllers.png)
 
 __Figure A.5: Fine and Gross Motor Abilities Used to Interact with Video Games__
 
 From [6]: __Soraine, S and Carette, J. (2020). Mechanical Experience, Competency Profiles, and Jutsu. Journal of Games, Self, and Society. Vol .2. p. 150 – 207.__
 
-![](https://github.com/BryanChiu/Mactivision/blob/master/Requirements%20Specification/assets/fine_and_gross_motor_abilities.png)
+![](https://github.com/BryanChiu/Mactivision/blob/master/Repo%20Assets/fine_and_gross_motor_abilities.png)
 
 #### 5.1.2 Project Background
 
@@ -1006,4 +1006,4 @@ __Excerpt A.6: Project Background__
 
 This excerpt was taken from a document given to us (Mactivision) from the client (Sasha Soraine) regarding the basic description of the project.
 
-![](https://github.com/BryanChiu/Mactivision/blob/master/Requirements%20Specification/assets/project_background.png)
+![](https://github.com/BryanChiu/Mactivision/blob/master/Repo%20Assets/project_background.png)
