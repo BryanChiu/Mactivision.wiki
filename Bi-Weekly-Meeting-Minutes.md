@@ -6,6 +6,7 @@
 * [Meeting 6 - January 21](#mactivision-meeting-6)
 * [Meeting 7 - February 04](#mactivision-meeting-7)
 * [Meeting 8 - February 25](#mactivision-meeting-8)
+* [Meeting 9 - March 11](#mactivision-meeting-9)
 ***
 ### Mactivision Meeting 1
 
@@ -348,3 +349,35 @@ Meeting took place on 2021-02-25 between 2:30 and 3:10.
 * Updates/fixes based off GitHub issue tracker
 * Report testing on Mac VM server
 * Should document rationale for game design decisions and configurable values
+
+# Mactivision Meeting 9
+Meeting took place on 2021-03-11 between 2:30 and 2:50pm.
+
+## Meeting Agenda
+* Discuss the bug reports from external testing phase and identify which bugs are priorities.
+* Discuss getting the client and server scripts working for the g-scale server.
+* Discuss priorities for next deliverable.
+
+## Bug Reports
+* Overall, the quality of the bug reports for the project were quite low.
+* The students reporting bugs made suggestions as if the games in the project were actually games and not just disguised user tests, which is a good sign were are on the right track.
+* Plan to address the issues from the bug report and manage them on Friday March 12.
+* The most important bug is to fix the UI scaling when the game window is resized.
+* Change the color of the hype bar to better let the user know which area they should stay in.
+* Good documentation provided for the external testing phase for end users. Keep up to date as we add features.
+
+## Server Issues
+* Work on getting the client and server running on the gscale server.
+* Get sudo access to the server 
+* Open ports required to send data between server script and unity.
+* Work on server script to support multiple users at the same time. 
+* Create the session id for the user to uniquely identify them.
+* Each player should have their own unique url to the game to help separate the data between multiple players.
+
+## Next Meeting 
+* Fix the start screen UI resize bug.
+* Make more progress on Game 3
+* Make server code more robust now that we have access to gscale server.
+* Fix misc bugs found by students during external testing. 
+* Update configuration guide / manual as we make updates.
+* More stress testing will be done between both parties to be discussed at next meeting.
