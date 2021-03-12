@@ -1,2 +1,2 @@
-![Mactivision logo](https://github.com/BryanChiu/Mactivision/blob/master/Mactivision.png)
+![Mactivision logo](https://github.com/BryanChiu/Mactivision/blob/master/Repo%20Assets/Mactivision.png)
 Welcome to the Mactivision wiki!
