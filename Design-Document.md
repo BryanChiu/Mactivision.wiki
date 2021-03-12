@@ -1929,7 +1929,7 @@ Many changes have been made to the SRS document in response to the creation of P
 | 27     | Added Data Manager interface            | Now that data manager is no longer a database it requires it's own interface. | [User Interface](https://github.com/BryanChiu/Mactivision/wiki/Software-Requirements-Specification#311-user-interfaces) |
 
 # 7. Module Relationship Diagram
-![](https://github.com/BryanChiu/Mactivision/blob/master/ERD.jpg)
+![](https://github.com/BryanChiu/Mactivision/blob/master/Repo%20Assets/ERD.jpg)
 
 # 8. Significant Design
 
