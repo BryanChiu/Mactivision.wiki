@@ -1,0 +1,39 @@
+### NOTE
+* Extremely large values will result in parse error for some variables
+* Invalid values will be ignored and replaced with the default
+* Default seed used by game is the current time
+
+### Digger
+
+| Key         | Default | Accepted       | Description |
+|-------------|---------|----------------|-------------|
+| "DigAmount" | 100     | ℕ > 0          | Amount of keystrokes to hit the bottom. Will round up to multiples of 10 as there are 10 blocks to dig. A `DigAmount` of 100 means each block will take 10 keystrokes to break |
+| "DigKey"    | “B”     | [Unity KeyCodes](https://docs.unity3d.com/ScriptReference/KeyCode.html) | Key used to dig
+
+### Feeder
+
+| Key                      | Default | Accepted                  | Description |
+|--------------------------|---------|---------------------------|-------------|
+| "Seed"                   | null    | string                    | Seed used for for random-number-generation |
+| "MaxGameTime"            | 90.0    | ℝ > 0                     | Maximum seconds elapsed before game ends |
+| "MaxFoodDispensed"       | 20      | ℕ > 0                     | Maximum food items dispensed before game ends |
+| "UniqueFoods"            | 6       | 1 ≤ ℕ ≤ 7                 | Amount of unique food items used |
+| "AverageUpdateFrequency" | 3.0     | ℝ > 0                     | Average amount of food items dispensed in between food choice updates. Will always be at least 1, or an update every dispense |
+| "UpdateFreqVariance"     | 0.3     | 0 ≤ ℝ ≤ 1                 | Variance of `AverageUpdateFrequency`. If `AverageUpdateFrequency`is 3, a variance 0 means it will always be 3 dispenses in between food choice updates. A variance of 1 will allow +/- 4 (-1 to 7), so it will be 1 to 7 dispenses between food choice updates |
+
+### Rockstar
+
+| Key                  | Default | Accepted                  | Description                                                                             |
+|----------------------|---------|---------------------------|-----------------------------------------------------------------------------------------|
+| "Seed"               | null    | string                    | Seed used for for random-number-generation                                              |
+| “MaxGameTime”        | 30.0    | ℝ > 0                     | Maximum seconds elapsed before game end                                                 |
+| "RockstarChangeFreq" | 1.0     | ℝ > 0                     | Average frequency in seconds at which the destination of the rockstar changes           |
+| "RockstarVelocity"   | 2.5     | ℝ > 0                     | Constant velocity of the rockstar                                                       |
+| "SpotlightVelocity"  | 3.0     | ℝ > 0                     | Constant velocity of the spotlight                                                      |
+| "MeterChangeFreq"    | 2.0     | ℝ > 0                     | Average frequency in seconds at which the meter changes velocity                        |
+| "MeterMinVel"        | 5.0     | ℝ > 0                     | Minimum amount per second the meter drops. Meter level is in range 0-100                |
+| "MeterMaxVel"        | 30.0    | ℝ > 0                     | Maximum amount per second the meter drops. Meter level is in range 0-100                |
+| "MeterUpVel"         | 60.0    | ℝ > 0                     | Constant amount per second the meter is raised by the player. Meter level is in range 0-100 |
+| "LeftKey"            | “A”     | [Unity KeyCodes](https://docs.unity3d.com/ScriptReference/KeyCode.html)| Key used to move the spotlight left                                                     |
+| "RightKey"           | “D”     | [Unity KeyCodes](https://docs.unity3d.com/ScriptReference/KeyCode.html)| Key used to move the spotlight right                                                    |
+| "UpKey"              | “L”     | [Unity KeyCodes](https://docs.unity3d.com/ScriptReference/KeyCode.html)| Key used to move the meter up                                                           |
