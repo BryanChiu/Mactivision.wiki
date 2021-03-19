@@ -47,37 +47,17 @@ Table of Contents
       * 4.3.2.3 [Memory Choice Metric Module](#4323-memory-choice-metric-module)
       * 4.3.2.4 [Linear Variable Metric Module](#4324-linear-variable-metric-module)
     * 4.3.3 [Metric JSON Writer Module](#433-metric-json-writer-module)
-  * 4.4 [Post-Processing Modules](#44-post-processing-modules)
-    * 4.4.1 [JSON Loader Module](#441-json-loader-module)
-    * 4.4.2 [Profile Parser Module](#442-profile-parser-module)
-    * 4.4.3 [Game Performance Modules](#443-game-performance-modules)
-      * 4.4.3.1 [Digger Performance Module](#4431-digger-performance-module)
-      * 4.4.3.2 [Feeder Performance Module](#4432-feeder-performance-module)
-      * 4.4.3.3 [Rockstar Performance Module](#4433-rockstar-performance-module)
+  * 4.4 [Server Modules](#44-server-modules)
    * 4.5 [Start Screen Module](#45-start-screen-module)
    * 4.6 [End Screen Module](#46-end-screen-module)
 * 5 [Traceability Matrix](#5-traceability-matrix)
 * 6 [List of Changes to SRS](#6-list-of-changes-to-srs)
 * 7 [Module Relationship Diagram](#7-module-relationship-diagram)
-* 8 [Significant Algorithms/Non-Trivial Invariants](#8-significant-design)
+* 8 [Significant Design](#8-significant-design)
   * 8.1 [Game Designs](#81-game-designs)
      * 8.1.1 [Digger Game](#811-digger-game)
      * 8.1.2 [Feeder Game](#812-feeder-game)
      * 8.1.3 [Rockstar Game](#813-rockstar-game)
-  * 8.2 [Algorithms](#81-algorithms)
-     * 8.2.1 [Post-Processing Algorithms](#821-post-processing-algorithms)
-       * 8.2.1.1 [Digger - Average Pressing Speed](#8211-digger-average-pressing-speed)
-       * 8.2.1.2 [Digger - Percent of Correct Presses](#8212-digger-percent-of-correct-presses)
-       * 8.2.1.3 [Feeder - Percent Choices Correct](#8213-feeder-percent-choices-correct)
-       * 8.2.1.4 [Feeder - Average Time To Make Guess](#8214-feeder-average-time-to-make-guess)
-       * 8.2.1.5 [Feeder - Average Time To Make Correct Guess on Liked Food](#8215-feeder-average-time-to-make-correct-guess-on-liked-food)
-       * 8.2.1.6 [Feeder - Average Time To Make Incorrect Guess on Liked Food](#8216-feeder-average-time-to-make-incorrect-guess-on-liked-food)
-       * 8.2.1.7 [Feeder - Average Time To Make Correct Guess on Disliked Food](#8217-feeder-average-time-to-make-correct-guess-on-disliked-food)
-       * 8.2.1.8 [Feeder - Average Time To Make Incorrect Guess on Disliked Food](#8218-feeder-average-time-to-make-incorrect-guess-on-disliked-food)
-       * 8.2.1.9 [Rockstar - Average Distance from Rockstar Moving](#8219-average-distance-from-rockstar)
-       * 8.2.1.10 [Rockstar - Average Reaction Time from Rockstar Moving](#8210-average-reaction-time-from-rockstar-moving)
-       * 8.2.1.11 [Rockstar - Percent Time Meter is in Good Range](#8211-rockstar-percent-time-meter-is-in-good-range)
-       * 8.2.1.12 [Rockstar - Average Level of Meter](#8212-rockstar-average-level-of-meter)
 
 # Revision History
 
@@ -1582,147 +1562,9 @@ This module represents the class `MetricJSONWriter`. It will be instantiated by 
 * exceptions: `CannotWriteToFileException`
 
 
-## 4.4 Post-Processing Modules
+## 4.4 Server Modules
 
-This section outlines all modules for processing the JSON data output from the [Measurement Modules](#43-measurement-modules) section.
-
-## 4.4.1 JSON Loader Module
-`singleton JSONLoader`
-### Uses
-None
-### Syntax
-#### **Exported Constants**
-None
-#### **Exported Types**
-* `FileNotFoundException`
-* `InvalidDataException`
-#### **Exported Access Programs**
-|Routine Name|In |Out |Exceptions |
-|---|---|---|---|
-|`LoadMetaJSON`|`string`|`JSON`|`FileNotFoundException`, `InvalidDataException`|
-|`LoadGameJSON`|`string`|`JSON`|`FileNotFoundException`, `InvalidDataException`|
-### Semantics
-#### **State Variables**
-None
-#### **Assumptions**
-None
-#### **Design Decision**
-This module represents a singleton class `JSONLoaderModule` which exposes two methods, `LoadMetaJSON(fileName: string)` which reads a _meta file_ and creates a dictionary represented by JSON of the contents of the file, and `LoadGameJSON(fileName: string)` which reads a _game file_ and creates a dictionary represented by JSON of the contents of the file. 
-#### **Access Routine Semantics**
-`LoadMetaJSON(fileName)`
-* transition: none
-* output: _out_ := `JSON` constructed from data in `fileName`
-* exceptions: if file at `fileName` doesn't exist := `FileNotFoundException`, if data in file at `fileName` is invalid := `InvalidDataException`
-
-`LoadGameJSON(fileName)`
-* transition: none
-* output: _out_ := `JSON` constructed from data in `fileName`
-* exceptions: if file at `fileName` doesn't exist := `FileNotFoundException`, if data in file at `fileName` is invalid := `InvalidDataException`
-
-## 4.4.2 Profile Parser Module
-`singleton ProfileParser`
-### Uses
-* [`JSONLoader`](#441-json-loader-module)
-### Syntax
-#### **Exported Constants**
-None
-#### **Exported Types**
-None
-#### **Exported Access Programs**
-|Routine Name|In |Out |Exceptions |
-|---|---|---|---|
-|`ParseBattery`|`string`, `string`|||
-### Semantics
-#### **State Variables**
-None
-#### **Assumptions**
-None
-#### **Design Decision**
-This module is the entry point for the Post-Processing Modules. It is run as a seperate program in a terminal. It will take two filenames as input, one for the input file to the program, and one for where the program will output to. This module is responsible for overseeing the calculations of all other post-processing modules; it will use `JSONLoader` to read all the JSON files, and then it will decide which game modules to call to calculate scores for the data, and output those scores to a JSON file.
-#### **Access Routine Semantics**
-`ParseBattery(inputFile, outputFile)`
-* transition: none
-* output: _file output_ := `JSON` at `outputFile`
-* exception: none
-## 4.4.3 Game Performance Modules
-
-This section outlines all modules for calculating the performance of a user in a specific game, based on the JSON output of the [Measurement Modules](#43-measurement-modules) section.
-
-## 4.4.3.1 Digger Performance Module
-`singleton DiggerPerformance`
-### Uses
-None
-### Syntax
-#### **Exported Constants**
-None
-#### **Exported Types**
-None
-#### **Exported Access Programs**
-|Routine Name|In |Out |Exceptions |
-|---|---|---|---|
-|`CalculateScores`|`JSON`|`JSON`||
-### Semantics
-#### **State Variables**
-None
-#### **Assumptions**
-None
-#### **Design Decision**
-This module calculates scores based on the _Digger Minigame_ data entered in `CalculateScores`. It does this using algorithms defined in [8.2.1 Post-Processing Algorithms](#8.2.1-post-processing-algorithms)
-#### **Access Routine Semantics**
-`CalculateScores(data)`
-* transition: none
-* output: `JSON`
-* exception: none
-## 4.4.3.2 Feeder Performance Module
-`singleton FeederPerformance`
-### Uses
-None
-### Syntax
-#### **Exported Constants**
-None
-#### **Exported Types**
-None
-#### **Exported Access Programs**
-|Routine Name|In |Out |Exceptions |
-|---|---|---|---|
-|`CalculateScores`|`JSON`|`JSON`||
-### Semantics
-#### **State Variables**
-None
-#### **Assumptions**
-None
-#### **Design Decision**
-This module calculates scores based on the _Feeder Minigame_ data entered in `CalculateScores`. It does this using algorithms defined in [8.2.1 Post-Processing Algorithms](#8.2.1-post-processing-algorithms)
-#### **Access Routine Semantics**
-`CalculateScores(data)`
-* transition: none
-* output: `JSON`
-* exception: none
-## 4.4.3.3 Rockstar Performance Module
-`singleton RockstarPerformance`
-### Uses
-None
-### Syntax
-#### **Exported Constants**
-None
-#### **Exported Types**
-None
-#### **Exported Access Programs**
-|Routine Name|In |Out |Exceptions |
-|---|---|---|---|
-|`CalculateScores`|`JSON`|`JSON`||
-### Semantics
-#### **State Variables**
-None
-#### **Assumptions**
-None
-#### **Design Decision**
-This module calculates scores based on the _Rockstar Minigame_ data entered in `CalculateScores`. It does this using algorithms defined in [8.2.1 Post-Processing Algorithms](#8.2.1-post-processing-algorithms)
-#### **Access Routine Semantics**
-`CalculateScores(data)`
-* transition: none
-* output: `JSON`
-* exception: none
+This section ______________________________________.
 
 ## 4.5 Start Screen Module
 This module handles the Battery start screen GUI. It displays configurations for developers and a start button for players and field for the player to input their name.
@@ -1946,70 +1788,4 @@ The feeder game measures updating working memory ability. The player avatar will
 ### 8.1.3 Rockstar Game
 
 The rockstar game measures divided attention ability. The player avatar will be asked to be a rockstar who is performing onstage for a crowd. A spot light will be moving around the stage during the performance. The player has to stay in the spot light so the fans can see the player perform. At the same time a gauge will measure the excitement levels of the crowd. If the crowd gets too excited the player has to calm the audience down. When the crowd gets bored the player has to excite them with fireworks. The goal is to keep the crowd just excited enough by staying in the spotlight and calming or exciting the crowd when needed. The position event module will be used to record the player position and the spotlight position. The linear variable metric event module used to record the fluctuations of the crowd gauge.
-
-## 8.2 Significant Algorithms
-1. Sorting algorithm
-The sorting algorithm are used to sort out different entities, to make a list or other form of date to be in a better order.
-2. Selecting algorithm
-The selection algorithms are used to find out certain data base on some conditions.
-
-## 8.2.1 Post-Processing Algorithms
-## 8.2.1.1 Digger: Average Pressing Speed 
-* Calculate difference between each press
-* Sum the delta times
-* output := Divide by number of events
-
-## 8.2.1.2 Digger: Percent of Correct Presses
-* counter = 0
-* For each event, if key equals correct key, counter ++
-* output := Divide counter by number of events
-
-## 8.2.1.3 Feeder: Percent Choices Correct
-* output := Divide number of correct guesses by number of guesses
-
-## 8.2.1.4 Feeder: Average Time to Make Guess
-* Calculate difference between guess made and guess available
-* Sum the delta times
-* Divide by number of guesses
-
-## 8.2.1.5 Feeder: Average Time to Make Correct Guess on Liked Food
-* Calculate difference between guess made and guess available
-* Sum the delta times
-* Divide by number of guesses
-
-## 8.2.1.6 Feeder: Average Time to Make Incorrect Guess on Liked Food
-* Calculate difference between guess made and guess available
-* Sum the delta times
-* Divide by number of guesses
-
-## 8.2.1.7 Feeder: Average Time to Make Correct Guess on DisLiked Food
-* Calculate difference between guess made and guess available
-* Sum the delta times
-* Divide by number of guesses
-
-## 8.2.1.8 Feeder: Average Time to Make Incorrect Guess on DisLiked Food
-* Calculate difference between guess made and guess available
-* Sum the delta times
-* Divide by number of guesses
-
-## 8.2.1.9 Rockstar: Average distance from Rockstar
-* totalDistance = 0
-* For each position event, subtract positions of spotlight and rockstar, add that to totalDistance
-* Output := Divide totalDistance by number of events
-
-## 8.2.1.10 Rockstar: Average reaction time from Rockstar Moving
-* totalReactionTime = 0
-* numReactions = 0
-* For each event where rockstar moves, find next event * where player moves toward it, and calculate difference in those times.
-* Add that to totalReactionTime, numReactions ++
-* Output := totalReactionTime / numReactions
-
-## 8.2.1.11 Rockstar: Percent Time Meter is in Good Range
-* counter = 0
-* For each event, if meter level is in good range, counter++
-* Divide counter by number of events
-## 8.2.1.12 Rockstar: Average Level of Meter
-* Sum the levels of each event
-* Divide the sum by number of events
-
 
