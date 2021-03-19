@@ -59,7 +59,7 @@ Table of Contents
 * 5 [Traceability Matrix](#5-traceability-matrix)
 * 6 [List of Changes to SRS](#6-list-of-changes-to-srs)
 * 7 [Module Relationship Diagram](#7-module-relationship-diagram)
-* 8 [Significant Algorithms/Non-Trivial Invariants](#8-significant-algorithms/non-trivial-invariants)
+* 8 [Significant Algorithms/Non-Trivial Invariants](#8-significant-design)
   * 8.1 [Game Designs](#81-game-designs)
      * 8.1.1 [Digger Game](#811-digger-game)
      * 8.1.2 [Feeder Game](#812-feeder-game)
