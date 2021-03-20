@@ -9,7 +9,7 @@
 |-------------|---------|----------------|-------------|
 | "MaxGameTime" | 100.0 | ℝ > 0          | Maximum seconds elapsed before game ends. Note: can be used to measure number of presses within a certain time, or to automatically progress battery after inactivity |
 | "DigAmount" | 100     | ℕ > 0          | Amount of keystrokes to hit the bottom. Will round up to multiples of 10 as there are 10 blocks to dig. A `DigAmount` of 100 means each block will take 10 keystrokes to break |
-| "DigKey"    | “B”     | [Unity KeyCodes](https://docs.unity3d.com/ScriptReference/KeyCode.html) | Key used to dig
+| "DigKey"    | “B”     | [Accepted Unity KeyCodes](https://github.com/BryanChiu/Mactivision/blob/master/Mactivision%20Mini-Games/Assets/Scripts/Metrics/KeyCodeDict.cs) | Key used to dig
 
 ### Feeder
 
@@ -35,6 +35,6 @@
 | "MeterMinVel"        | 5.0     | ℝ > 0                     | Minimum amount per second the meter drops. Meter level is in range 0-100                |
 | "MeterMaxVel"        | 30.0    | ℝ > 0                     | Maximum amount per second the meter drops. Meter level is in range 0-100                |
 | "MeterUpVel"         | 60.0    | ℝ > 0                     | Constant amount per second the meter is raised by the player. Meter level is in range 0-100 |
-| "LeftKey"            | “A”     | [Unity KeyCodes](https://docs.unity3d.com/ScriptReference/KeyCode.html)| Key used to move the spotlight left                                                     |
-| "RightKey"           | “D”     | [Unity KeyCodes](https://docs.unity3d.com/ScriptReference/KeyCode.html)| Key used to move the spotlight right                                                    |
-| "UpKey"              | “L”     | [Unity KeyCodes](https://docs.unity3d.com/ScriptReference/KeyCode.html)| Key used to move the meter up                                                           |
+| "LeftKey"            | “A”     | [Accepted Unity KeyCodes](https://github.com/BryanChiu/Mactivision/blob/master/Mactivision%20Mini-Games/Assets/Scripts/Metrics/KeyCodeDict.cs)| Key used to move the spotlight left                                                     |
+| "RightKey"           | “D”     | [Accepted Unity KeyCodes](https://github.com/BryanChiu/Mactivision/blob/master/Mactivision%20Mini-Games/Assets/Scripts/Metrics/KeyCodeDict.cs)| Key used to move the spotlight right                                                    |
+| "UpKey"              | “L”     | [Accepted Unity KeyCodes](https://github.com/BryanChiu/Mactivision/blob/master/Mactivision%20Mini-Games/Assets/Scripts/Metrics/KeyCodeDict.cs)| Key used to move the meter up                                                           |
