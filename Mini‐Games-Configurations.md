@@ -17,7 +17,7 @@
 | "Seed"                   | null    | string                    | Seed used for for random-number-generation |
 | "MaxGameTime"            | 90.0    | ℝ > 0                     | Maximum seconds elapsed before game ends |
 | "MaxFoodDispensed"       | 20      | ℕ > 0                     | Maximum food items dispensed before game ends |
-| "UniqueFoods"            | 6       | 1 ≤ ℕ ≤ 7                 | Amount of unique food items used |
+| "UniqueFoods"            | 6       | 2 ≤ ℕ ≤ 7                 | Amount of unique food items used. Will choose randomly from the list [hamburger, pizza, taco, hotdog, donut, ice cream, muffin] |
 | "AverageUpdateFrequency" | 3.0     | ℝ > 0                     | Average amount of food items dispensed in between food choice updates. Will always be at least 1, or an update every dispense |
 | "UpdateFreqVariance"     | 0.3     | 0 ≤ ℝ ≤ 1                 | Variance of `AverageUpdateFrequency`. If `AverageUpdateFrequency`is 3, a variance 0 means it will always be 3 dispenses in between food choice updates. A variance of 1 will allow +/- 4 (-1 to 7), so it will be 1 to 7 dispenses between food choice updates |
 
