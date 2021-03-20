@@ -7,6 +7,7 @@
 
 | Key         | Default | Accepted       | Description |
 |-------------|---------|----------------|-------------|
+| "MaxGameTime" | 100.0 | ℝ > 0          | Maximum seconds elapsed before game ends. Note: can be used to measure number of presses within a certain time, or to automatically progress battery after inactivity |
 | "DigAmount" | 100     | ℕ > 0          | Amount of keystrokes to hit the bottom. Will round up to multiples of 10 as there are 10 blocks to dig. A `DigAmount` of 100 means each block will take 10 keystrokes to break |
 | "DigKey"    | “B”     | [Unity KeyCodes](https://docs.unity3d.com/ScriptReference/KeyCode.html) | Key used to dig
 
@@ -15,10 +16,10 @@
 | Key                      | Default | Accepted                  | Description |
 |--------------------------|---------|---------------------------|-------------|
 | "Seed"                   | null    | string                    | Seed used for for random-number-generation |
-| "MaxGameTime"            | 90.0    | ℝ > 0                     | Maximum seconds elapsed before game ends |
+| "MaxGameTime"            | 90.0    | ℝ > 0                     | Maximum seconds elapsed before game ends. Note: each food dispensed takes on average 4.5 seconds, but varies depending on AverageUpdateFrequency and speed/correctness of the player |
 | "MaxFoodDispensed"       | 20      | ℕ > 0                     | Maximum food items dispensed before game ends |
 | "UniqueFoods"            | 6       | 2 ≤ ℕ ≤ 7                 | Amount of unique food items used. Will choose randomly from the list [hamburger, pizza, taco, hotdog, donut, ice cream, muffin] |
-| "AverageUpdateFrequency" | 3.0     | ℝ > 0                     | Average amount of food items dispensed in between food choice updates. Will always be at least 1, or an update every dispense |
+| "AverageUpdateFrequency" | 3.0     | ℝ > 0                     | Average amount of food items dispensed in between food choice updates. Will always be at least 1, or an update after every dispense |
 | "UpdateFreqVariance"     | 0.3     | 0 ≤ ℝ ≤ 1                 | Variance of `AverageUpdateFrequency`. If `AverageUpdateFrequency`is 3, a variance 0 means it will always be 3 dispenses in between food choice updates. A variance of 1 will allow +/- 4 (-1 to 7), so it will be 1 to 7 dispenses between food choice updates |
 
 ### Rockstar
