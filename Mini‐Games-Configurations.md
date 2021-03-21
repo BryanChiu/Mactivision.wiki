@@ -1,6 +1,6 @@
 ### NOTE
-* Extremely large values will result in parse error for some variables
-* Invalid values will be ignored and replaced with the default
+* Extremely large values will result in parse error for some number variables
+* Invalid values will be ignored and replaced with the default (i.e. invalid KeyCodes, negative numbers)
 * Default seed used by game is the current time
 
 ### Digger
