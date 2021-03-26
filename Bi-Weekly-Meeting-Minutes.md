@@ -7,6 +7,7 @@
 * [Meeting 7 - February 04](#mactivision-meeting-7)
 * [Meeting 8 - February 25](#mactivision-meeting-8)
 * [Meeting 9 - March 11](#mactivision-meeting-9)
+* [Meeting 10 - March 25](#mactivision-meeting-10)
 ***
 ### Mactivision Meeting 1
 
@@ -381,3 +382,51 @@ Meeting took place on 2021-03-11 between 2:30 and 2:50pm.
 * Fix misc bugs found by students during external testing. 
 * Update configuration guide / manual as we make updates.
 * More stress testing will be done between both parties to be discussed at next meeting.
+
+# Mactivision Meeting 10
+Meeting took place on 2021-03-25 between 2:30 and 3:00.
+
+## Meeting Agenda
+* Discuss progress with final code push
+* Discuss server implementation of player to config mapping
+* Discuss any changes that need to be made for final push
+* Discuss presentation and booth
+
+## Progress
+* Show the more up to date Rockstar game.
+* Show crowd animation effects and configuration to disable and enable music and crowd.
+* Show improved the feedback for vertical bars.
+* Add instrument to player (mic or guitar)
+* Improve fireworks effects.
+
+## Server Implementation
+* Each server will search one battery configuration
+* Players will be given a url to the battery.
+* The server can handle multiple users at once using tokens.
+* Need to work on server documentation for final code push.
+
+## Misc Changes for Final Push
+* Make back and forth button for instructions.
+* Better instructions for each game.
+* Get tests working with newer builds.
+* Add new tests for server and Rockstar game.
+* Update SRS and Design Doc.
+* Update documentation for server, configuration and a general how to.
+* General code clean up.
+
+## Explain how Testers will use Battery
+* Participates are given a url and can participate or not.
+* We don't have to connect the user to the battery results.
+* Server will run with one battery configuration.
+* A new configuration will require a server restart.
+* The same url can be used for the new battery.
+
+## Player Error Handling
+* Keep debug info for final build, players can send this information to the testers to provide feedback if something is broken on the player's end or the tester's (server, configuration, game etc.)
+* If the game crashes or fails just get the player to restart the game. The data might end up half complete but the testers will purge that data when collecting all results for analyses.
+
+## Next
+* Code Complete March 30
+* Video April 1
+* Final Video April 5th
+
