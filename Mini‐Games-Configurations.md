@@ -9,7 +9,7 @@
 | Key         | Default | Accepted       | Description |
 |-------------|---------|----------------|-------------|
 | "MaxGameTime" | 100.0 | ℝ > 0          | Maximum seconds elapsed before game ends. Note: can be used to measure number of presses within a certain time, or to automatically progress battery after inactivity |
-| "DigAmount" | 100     | ℕ > 0          | Amount of keystrokes to hit the bottom. Will round up to multiples of 10 as there are 10 blocks to dig. `DigAmount = 100` means each block will take 10 keystrokes to break |
+| "DigAmount" | 100     | ℕ > 0          | Amount of keystrokes to hit the bottom |
 | "DigKey"    | “B”     | [Accepted Unity KeyCodes](https://github.com/BryanChiu/Mactivision/blob/master/Mactivision%20Mini-Games/Assets/Scripts/Metrics/KeyCodeDict.cs) | Key used to dig
 
 ### Feeder
