@@ -9,7 +9,7 @@
 | Key         | Default | Accepted       | Description |
 |-------------|---------|----------------|-------------|
 | "MaxGameTime" | 100.0 | ℝ > 0          | Maximum seconds elapsed before game ends. Note: can be used to measure number of presses within a certain time, or to automatically progress battery after inactivity |
-| "DigAmount" | 100     | ℕ > 0          | Amount of keystrokes to hit the bottom |
+| "DigAmount" | 100     | ℕ > 0          | Amount of keystrokes to dig the out the hole. Note: metric can record more than this value |
 | "DigKey"    | “B”     | [Accepted Unity KeyCodes](https://github.com/BryanChiu/Mactivision/blob/master/Mactivision%20Mini-Games/Assets/Scripts/Metrics/KeyCodeDict.cs) | Key used to dig
 
 ### Feeder
