@@ -2287,23 +2287,23 @@ The `Session` Module stores data for a single `Session` object.
 Table #1 Functional requirements and descriptions from [SRS](https://github.com/BryanChiu/Mactivision/wiki/Software-Requirements-Specification#32-functional)
 | ID | Description |
 |----|-------------|
-| F-1 | Record input from player. |
-| F-2 | Record start and end times for each game. |
-| F-3 | Display game instructions. |
-| F-4 | Show post game instructions |
-| F-5 | Use different configurations for each game. |
-| F-6 | Output the measurements collected for each game session. |
-| F-7 | Save different configurations for each game after Battery |
-| F-8 | Multiple users can run the Battery at once. |
-| F-9 | A Mini-game needs to switch between states. |
-| F-10 | Battery and Mini-game Instructions. |
-| F-11 | Use game entities to interact with the Player. |
-| F-12 | Battery can switch between Mini-games. |
-| F-13 | Provide a mechanism to generate a blank configurations. |
-| F-14 | Ability to measure Cognitive and Physical abilities during a Mini-game. |
-| F-15 | Send GET and POST requests between Battery and Server. |
-| F-16 | Animation Manager. |
-| F-17 | Physics Manager. |
+| [F-1](https://github.com/BryanChiu/Mactivision/wiki/Software-Requirements-Specification#id-f-1-type-functional) | Record input from player. |
+| [F-2](https://github.com/BryanChiu/Mactivision/wiki/Software-Requirements-Specification#id-f-2-type-functional) | Record start and end times for each game. |
+| [F-3](https://github.com/BryanChiu/Mactivision/wiki/Software-Requirements-Specification#id-f-3-type-functional) | Display game instructions. |
+| [F-4](https://github.com/BryanChiu/Mactivision/wiki/Software-Requirements-Specification#id-f-4-type-functional) | Show post game instructions |
+| [F-5](https://github.com/BryanChiu/Mactivision/wiki/Software-Requirements-Specification#id-f-5-type-functional) | Use different configurations for each game. |
+| [F-6](https://github.com/BryanChiu/Mactivision/wiki/Software-Requirements-Specification#id-f-6-type-functional) | Output the measurements collected for each game session. |
+| [F-7](https://github.com/BryanChiu/Mactivision/wiki/Software-Requirements-Specification#id-f-7-type-functional) | Save different configurations for each game after Battery |
+| [F-8](https://github.com/BryanChiu/Mactivision/wiki/Software-Requirements-Specification#id-f-8-type-functional) | Multiple users can run the Battery at once. |
+| [F-9](https://github.com/BryanChiu/Mactivision/wiki/Software-Requirements-Specification#id-f-9-type-functional) | A Mini-game needs to switch between states. |
+| [F-10](https://github.com/BryanChiu/Mactivision/wiki/Software-Requirements-Specification#id-f-10-type-functional) | Battery and Mini-game Instructions. |
+| [F-11](https://github.com/BryanChiu/Mactivision/wiki/Software-Requirements-Specification#id-f-11-type-functional) | Use game entities to interact with the Player. |
+| [F-12](https://github.com/BryanChiu/Mactivision/wiki/Software-Requirements-Specification#id-f-12-type-functional) | Battery can switch between Mini-games. |
+| [F-13](https://github.com/BryanChiu/Mactivision/wiki/Software-Requirements-Specification#id-f-13-type-functional) | Provide a mechanism to generate a blank configurations. |
+| [F-14](https://github.com/BryanChiu/Mactivision/wiki/Software-Requirements-Specification#id-f-14-type-functional) | Ability to measure Cognitive and Physical abilities during a Mini-game. |
+| [F-15](https://github.com/BryanChiu/Mactivision/wiki/Software-Requirements-Specification#id-f-15-type-functional) | Send GET and POST requests between Battery and Server. |
+| [F-16](https://github.com/BryanChiu/Mactivision/wiki/Software-Requirements-Specification#id-f-16-type-functional) | Animation Manager. |
+| [F-17](https://github.com/BryanChiu/Mactivision/wiki/Software-Requirements-Specification#id-f-17-type-functional) | Physics Manager. |
 
 Table #2 Traceability Matrix between functional requirements and modules
 | Module Name                    | Code      | Requirements |
