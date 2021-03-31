@@ -809,7 +809,8 @@ The Mini-games will use Metric Modules to output player data collected during th
 
 ### 3.2 Functional
 
-ID F-1         | Type: Functional 
+#### ID F-1 Type: Functional
+| | | 
 ---------------|----------------------------------------------------------------
 PUC: M-4,5,6   | Originator: Team
 Description    | Record input from player.
@@ -817,7 +818,8 @@ Rationale      | In order to measure physical abilities of player, the Metric Mo
 Constraints    | The project must support multiple controllers so a controller abstraction will be needed. Keyboard being the highest priority.
 Priority       | Very High
 
-ID F-2         | Type: Functional 
+#### ID F-2 Type: Functional 
+| | |
 ---------------|----------------------------------------------------------------
 PUC: M-1,2,3   | Originator: Team
 Description    | Record start and end times for each game.
@@ -825,7 +827,8 @@ Rationale      | Timers are needed to measure the cognitive and physical abiliti
 Constraints    | Metric Modules must coordinate timers with each individual Mini-game.
 Priority       | Very High
 
-ID F-3         | Type: Functional 
+#### ID F-3 Type: Functional 
+| | |
 ---------------|----------------------------------------------------------------
 PUC: M-4       | Originator: Team
 Description    | Show game instructions
@@ -833,7 +836,8 @@ Rationale      | Display input instructions on which inputs are required to play
 Constraints    | Instructions should be understandable. If the instructions require mulitple pages, players should be able to be got back for forth.
 Priority       | Very High
 
-ID F-4         | Type: Functional 
+#### ID F-4 Type: Functional 
+| | | 
 ---------------|----------------------------------------------------------------
 PUC: M-6       | Originator: Team
 Description    | Show post game instructions
@@ -841,7 +845,8 @@ Rationale      | Notify to the player that the game has ended and they can hit a
 Constraints    | Don't want the user to accidentally skip the introduction of the next scene.
 Priority       | Very High
 
-ID F-5         | Type: Functional 
+#### ID F-5 Type: Functional 
+| | | 
 ---------------|----------------------------------------------------------------
 PUC: B-3,4,11 S-1,2,5  | Originator: Team
 Description    | Use different configurations for each game.
@@ -849,7 +854,8 @@ Rationale      | Allows researcher to change the functionality of the game to im
 Constraints    | Make sure configurations are valid.
 Priority       | High
 
-ID F-6         | Type: Functional 
+#### ID F-6 Type: Functional 
+| | | 
 ---------------|----------------------------------------------------------------
 PUC: G-13 M-7 S-9 C-2 | Originator: Team
 Description    | Output the measurements collected for each game session.
@@ -857,7 +863,8 @@ Rationale      | Required to tune measurement collecting techniques and for over
 Constraints    | Output must be organized enough to be human readable.
 Priority       | Very High
 
-ID F-7         | Type: Functional 
+#### ID F-7 Type: Functional 
+| | | 
 ---------------|----------------------------------------------------------------
 PUC: B-13 C-2  | Originator: Team
 Description    | Save different configurations for each game after Battery.
@@ -865,7 +872,8 @@ Rationale      | Researchers need to know which configurations produced which re
 Constraints    | Where to save configurations so they don't overwrite each other.
 Priority       | Very High
 
-ID F-8         | Type: Functional 
+#### ID F-8 Type: Functional 
+| | | 
 ---------------|----------------------------------------------------------------
 PUC: S-6,7,8   | Originator: Team
 Description    | Multiple users can run the Battery at once.
@@ -873,7 +881,8 @@ Rationale      | Players do not complete the Battery one at a time. Players may 
 Constraints    | How does the Battery and Server Module distinguish different players?
 Priority       | Very High
 
-ID F-9         | Type: Functional 
+#### ID F-9 Type: Functional 
+| | | 
 ---------------|----------------------------------------------------------------
 PUC: G-10      | Originator: Team
 Description    | A Mini-game needs to switch between states.
@@ -881,7 +890,8 @@ Rationale      | A Mini-game needs to run the game, show pre and post game instr
 Constraints    | Making sure the Player doesn't accidentally switch states too quickly.
 Priority       | Very High
 
-ID F-10        | Type: Functional 
+#### ID F-10 Type: Functional 
+| | | 
 ---------------|----------------------------------------------------------------
 PUC: B-1,G-12,13,14,15,16,17   | Originator: Team
 Description    | Battery and Mini-game Instructions 
@@ -889,7 +899,8 @@ Rationale      | Players need instructions on how to complete the run the Batter
 Constraints    | Make sure instructions are easy to understand.
 Priority       | Very High
 
-ID F-11        | Type: Functional 
+#### ID F-11 Type: Functional 
+| | | 
 ---------------|----------------------------------------------------------------
 PUC: G-3,7,8,9 | Originator: Team
 Description    | Use game entities to interact with the Player.
@@ -897,7 +908,8 @@ Rationale      | Almost all games require the Player to interact with non player
 Constraints    | Make sure entities are properly created and destroyed to not waste memory.
 Priority       | Very High
 
-ID F-12        | Type: Functional 
+#### ID F-12 Type: Functional 
+| | | 
 ---------------|----------------------------------------------------------------
 PUC: B-5,8 G-10| Originator: Team
 Description    | Battery can switch between Mini-games.
@@ -905,7 +917,8 @@ Rationale      | A Battery contains multiple Mini-games in order for the player 
 Constraints    | Keep Mini-games light-weight to improve switching performance.
 Priority       | Very High
 
-ID F-13        | Type: Functional 
+#### ID F-13 Type: Functional 
+| | | 
 ---------------|----------------------------------------------------------------
 PUC: B-11      | Originator: Team
 Description    | Provide a mechanism to generate a blank configurations.
@@ -913,7 +926,8 @@ Rationale      | Which Mini-game variables are available to change are stored us
 Constraints    | The JSON configuration files have to contain type data in order to convert from GameConfig objects to JSON and back.
 Priority       | Low
 
-ID F-14        | Type: Functional 
+#### ID F-14 Type: Functional 
+| | | 
 ---------------|----------------------------------------------------------------
 PUC: B-11      | Originator: Team
 Description    | Ability to measure Cognitive and Physical abilities during a Mini-game. 
@@ -921,7 +935,8 @@ Rationale      | The purpose of the project is, through a series of Mini-games, 
 Constraints    | Requires a research in Psychology understand the abilities and how to measure them effectively. 
 Priority       | Very High
 
-ID F-15        | Type: Functional 
+#### ID F-15 Type: Functional 
+| | |  
 ---------------|----------------------------------------------------------------
 PUC: C-1,2     | Originator: Team
 Description    | Send GET and POST requests between Battery and Server. 
@@ -929,7 +944,8 @@ Rationale      | These requests allow communication between the Battery and the 
 Constraints    | Requires knowledge of HTTP requests and a running server to host the Battery and Server Module.
 Priority       | Very High
 
-ID F-16        | Type: Functional 
+#### ID F-16 Type: Functional 
+| | | 
 ---------------|----------------------------------------------------------------
 PUC: G-4,G-5   | Originator: Team
 Description    | Player and Entity Animations
@@ -937,7 +953,8 @@ Rationale      | Allow for animations to exist within the game.
 Constraints    | Must work with in the constraints of Unity API. Animations requires many more assets to act as key frames.
 Priority       | Very High
 
-ID F-17        | Type: Functional 
+#### ID F-17 Type: Functional 
+| | | 
 ---------------|----------------------------------------------------------------
 PUC: G-9       | Originator: Team
 Description    | 2D Physics
