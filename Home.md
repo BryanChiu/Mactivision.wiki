@@ -46,3 +46,5 @@ The feeder game measures updating working memory ability. The player will be ask
 
 The rockstar game measures divided attention ability. In this mini-game, the player works backstage to help the rockstar perform their show. As the rockstar performs, the player must control the spotlight, keeping it on the rockstar. At the same time a gauge will measure the excitement of the crowd. The player has to monitor and keep the crowd energy at a comfortable level by deploying an adequate amount of fireworks. The player must manage these two tasks simultaneously. The position event module will be used to record the player position and the spotlight position. The linear variable metric event module used to record the fluctuations of the crowd gauge.
 
+[Demo Video](https://youtu.be/hvBHpPJgVD8)
+
