@@ -28,6 +28,8 @@ specifications, with any combination and any number of mini-games, and thus
 can be used to measure the change in a user’s
 performance when using different mini-game parameters.
 
+***
+
 ### Digger
 
 ![Digger screenshot](https://github.com/BryanChiu/Mactivision/blob/master/Repo%20Assets/digger.png)
@@ -45,6 +47,8 @@ The feeder game measures updating working memory ability. The player will be ask
 ![Rockstar screenshot](https://github.com/BryanChiu/Mactivision/blob/master/Repo%20Assets/rockstar.png)
 
 The rockstar game measures divided attention ability. In this mini-game, the player works backstage to help the rockstar perform their show. As the rockstar performs, the player must control the spotlight, keeping it on the rockstar. At the same time a gauge will measure the excitement of the crowd. The player has to monitor and keep the crowd energy at a comfortable level by deploying an adequate amount of fireworks. The player must manage these two tasks simultaneously. The position event module will be used to record the player position and the spotlight position. The linear variable metric event module used to record the fluctuations of the crowd gauge.
+
+***
 
 [Demo Video](https://youtu.be/hvBHpPJgVD8)
 
